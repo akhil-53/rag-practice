@@ -1,0 +1,90 @@
+question,expected,source,page
+Which organizations are the authors of the layered TLS 1.3 performance analysis paper affiliated with?,"Telefonica Innovación Digital, Keysight Technologies and Universidad Carlos III de Madrid",2603.11006v2 1.pdf,1
+How many requests were made in the layered TLS 1.3 study per performance test and in total?,About 30K requests per performance test and around 1 million requests in total,2603.11006v2 1.pdf,2
+By what year does the NSA's CNSA 2.0 guidance require national security systems to adopt ML-KEM for key establishment?,2030,2603.11006v2 1.pdf,2
+What are the five layers used to decompose HTTP-over-TLS latency in the layered analysis?,"TCP handshake, TCP-to-TLS delay, TLS handshake, TLS-to-Application delay and Application response",2603.11006v2 1.pdf,4
+What happens on the client during the TCP-to-TLS delay?,"The client initializes the TLS context, generates the ephemeral key-exchange material and serializes the ClientHello",2603.11006v2 1.pdf,4
+When did Google Chrome enable hybrid post-quantum key exchange by default?,"In Chrome 124, April 2024",2603.11006v2 1.pdf,4
+"Which versions of Nginx, OpenSSL, liboqs and the OQS provider were used on the server in the layered TLS study?","Nginx 1.27.3, OpenSSL 3.4.0, liboqs 0.12.0 and OQS provider 0.8.0",2603.11006v2 1.pdf,6
+Which tool generated the client traffic in the layered TLS 1.3 study?,Keysight CyPerf,2603.11006v2 1.pdf,6
+What backend response configurations were tested in the layered TLS study?,"Direct (minimal response body), 4 KB response body and 40 KB response body",2603.11006v2 1.pdf,7
+How is Glass's delta calculated in the layered TLS study?,The difference between the PQC and x25519 means divided by the standard deviation of the x25519 baseline,2603.11006v2 1.pdf,8
+Why did the layered TLS study need to export the SSLKEYLOGFILE for each test run?,"To decrypt the packet captures and reliably correlate requests across the TCP, TLS and HTTP boundaries",2603.11006v2 1.pdf,8
+Which key exchange groups were compared in the layered TLS study?,"x25519 (classical), x25519_MLKEM512 and x25519_MLKEM768 (hybrid), and MLKEM512 and MLKEM1024 (pure post-quantum)",2603.11006v2 1.pdf,8
+Why was 0-RTT mode excluded from the layered TLS study?,To isolate and measure the full cryptographic overhead of each algorithm without amortization,2603.11006v2 1.pdf,9
+What was the median TCP-to-TLS delay for x25519 and x25519_MLKEM768 with a 4 KB response?,0.294 ms for x25519 and 1.903 ms for x25519_MLKEM768,2603.11006v2 1.pdf,11
+What was the p95 TLS handshake latency of MLKEM512 with a 4 KB response in the layered TLS study?,9.999 ms,2603.11006v2 1.pdf,11
+How could a TLS library reduce the post-quantum TCP-to-TLS overhead?,By precomputing the ephemeral ClientHello key shares ahead of connection establishment (for example by keeping a small pool of ready-to-use key shares),2603.11006v2 1.pdf,13
+What was the median (p50) TCP-to-TLS overhead factor for x25519_MLKEM768?,6.47,2603.11006v2 1.pdf,16
+What share of total end-to-end connection time did the post-quantum cryptographic penalty account for in the layered TLS study?,6-14%,2603.11006v2 1.pdf,17
+How did the median application response latency for x25519 change when the response body grew from 4 KB to 40 KB?,It rose from 9.07 ms to 12.03 ms (+32.7%),2603.11006v2 1.pdf,18
+What was the mean client CPU utilization for x25519 and x25519_MLKEM768 in the layered TLS study?,3.72% for x25519 and 8.71% for x25519_MLKEM768,2603.11006v2 1.pdf,20
+What is the client key_share size for MLKEM1024?,1568 bytes,2603.11006v2 1.pdf,20
+Why is the server-side cost of ML-KEM key exchange small in TLS 1.3?,"The server performs only a single, comparatively inexpensive encapsulation, while the client does the heavier key generation and decapsulation",2603.11006v2 1.pdf,21
+What was the median end-to-end latency for x25519 with a 4 KB response?,16.54 ms,2603.11006v2 1.pdf,22
+Which configuration had the highest median end-to-end latency in the 4 KB scenario of the layered TLS study?,"x25519_MLKEM512, at 20.26 ms (+22.5% over x25519)",2603.11006v2 1.pdf,22
+Which AI tool did the authors of the layered TLS study disclose using?,GitHub Copilot,2603.11006v2 1.pdf,25
+Which project and funding programme supported the layered TLS study?,"The PQNEXT project, funded by the European Union's Horizon Europe programme (Grant Agreement No. 101225759)",2603.11006v2 1.pdf,25
+How many TLS 1.3 connections were measured in the slow and lossy networks study?,"6,600",main 2.pdf,1
+How much did hybrid key exchange (X25519MLKEM768) add to the median handshake without network impairment in the slow and lossy networks study?,0.12 ms,main 2.pdf,1
+Why does key exchange need to be replaced with post-quantum algorithms sooner than signatures?,"An attacker can record encrypted traffic today and decrypt it once a quantum computer exists, whereas a signature only has to resist forgery while the connection is being made",main 2.pdf,1
+What are the five configurations compared in the slow and lossy networks study?,"Classical, Hybrid, PQ-KEX, PQ-ML-DSA and PQ-SLH-DSA",main 2.pdf,3
+What are the delay and round-trip time of the slow network in the post-quantum TLS study?,"100 ms delay in each direction, giving a round-trip time of 200 ms",main 2.pdf,3
+What packet loss was applied in the lossy network condition?,2% independent random loss in each direction,main 2.pdf,3
+How many bytes can the server send in one and in two rounds with an initial congestion window of ten segments?,"14,480 bytes in one round and 43,440 bytes in two rounds",main 2.pdf,3
+How did the control experiment differ from the main experiment in the slow and lossy networks study?,"The server certificate was signed directly by the root, so no intermediate certificate was sent (short chain)",main 2.pdf,3
+What hardware and OpenSSL version were used in the slow and lossy networks study?,"An Apple M5 computer (10 cores, 16 GB) running a Linux ARM64 virtual machine with OpenSSL 4.1.0",main 2.pdf,4
+Why was the first run of Experiment 1 discarded in the slow and lossy networks study?,An unrelated software build was running on the same computer,main 2.pdf,4
+What was the median handshake time for PQ-ML-DSA and PQ-SLH-DSA on the slow network?,409.5 ms for PQ-ML-DSA and 615.1 ms for PQ-SLH-DSA,main 2.pdf,4
+Is the added latency on the slow network caused by key exchange or by authentication?,"Authentication, not key exchange",main 2.pdf,4
+How many bytes does PQ-ML-DSA send with the full certificate chain and by how much does this exceed the first window?,"15,701 bytes, which is 1,221 bytes more than the first window can hold",main 2.pdf,4
+What was the median PQ-ML-DSA handshake time on the slow network with the short certificate chain?,"207.8 ms, matching Classical at 207.9 ms",main 2.pdf,4
+How long did building the ClientHello take for Classical and Hybrid on the normal network in the slow and lossy networks study?,A median of 0.071 ms for Classical and 0.115 ms for Hybrid,main 2.pdf,4
+What percentage of Classical and PQ-SLH-DSA connections needed a retransmission on the slow+lossy network?,8.7% of Classical and 41.3% of PQ-SLH-DSA connections,main 2.pdf,5
+"By what factor did post-quantum key exchange, ML-DSA certificates and SLH-DSA certificates increase the data volume per handshake?","2.6 for post-quantum key exchange, 12 for ML-DSA certificates and 39 for SLH-DSA certificates",main 2.pdf,5
+What was the interaction between delay and loss for PQ-SLH-DSA?,"+127.5 ms, with a 95% interval of +92.8 to +169.2 ms",main 2.pdf,6
+What are the public key and signature sizes of ML-DSA-65?,"A 1,952-byte public key and a 3,309-byte signature",main 2.pdf,6
+How long does one SLH-DSA-128f signing operation take?,A median of 8.452 ms,main 2.pdf,6
+How can operators keep the server flight below the initial congestion window?,"Use shorter certificate chains, a larger initial window or certificate compression",main 2.pdf,6
+What initial window size would already hold the full ML-DSA flight according to the model?,11 segments (not verified experimentally),main 2.pdf,6
+What does the slow and lossy networks study suggest for a migration to post-quantum TLS?,"Introduce hybrid key exchange first, and treat the certificate chain size as a design parameter when signatures follow",main 2.pdf,7
+Which university are the authors of the Indian equities and cryptocurrencies portfolio paper from?,"Vellore Institute of Technology (VIT), Vellore, India",paper_revised.pdf,1
+Which six allocation policies are compared in the portfolio study?,"Equal weighting (1/N), Markowitz MVO, HRP, XGBoost-MVO, LSTM-MVO and PPO",paper_revised.pdf,1
+What per-asset and cryptocurrency caps do the three MVO variants share?,A 15% per-asset cap and a 10% aggregate cryptocurrency cap,paper_revised.pdf,1
+What period does the portfolio backtest cover?,"November 9, 2017 to December 29, 2023 (1,517 trading days)",paper_revised.pdf,2
+Why does the portfolio backtest start in November 2017?,"It requires prices for all ten assets, and Ethereum data begin in November 2017",paper_revised.pdf,2
+Which two cryptocurrencies are in the portfolio study's asset universe?,Bitcoin (BTC-USD) and Ethereum (ETH-USD),paper_revised.pdf,2
+Why was the FinBERT sentiment feature excluded from the reported results?,"It was applied to synthetic headlines that contain hindsight, because a complete dated news corpus was not available",paper_revised.pdf,2
+How many times was the portfolio rebalanced in the base backtest?,51 rebalances over 74 months,paper_revised.pdf,2
+What is the smallest feasible per-asset cap given eight equities and a 10% crypto cap?,11.25%,paper_revised.pdf,2
+What is the starting capital in the portfolio backtest?,"INR 10,00,000",paper_revised.pdf,2
+What TDS does the cost engine apply to cryptocurrency sales and from when?,"1% tax deducted at source on sales from July 1, 2022",paper_revised.pdf,2
+At what rates does the portfolio study tax short- and long-term equity gains?,15% on short-term gains and 10% on long-term gains above INR 1 lakh,paper_revised.pdf,2
+What does the 1/N-C control portfolio hold?,11.25% in each equity and 5% in each cryptocurrency,paper_revised.pdf,3
+What risk-free rate is used in the portfolio study?,6%,paper_revised.pdf,3
+How is the XGBoost model configured in the portfolio study?,"50 trees with depth 3, trained on a rolling 504-day window to predict the 20-day-forward return",paper_revised.pdf,3
+How many timesteps is the PPO agent trained for at each rebalance?,"2,000 timesteps",paper_revised.pdf,3
+What dates define the COVID-19 crash regime in the portfolio study?,"February 15 to April 15, 2020",paper_revised.pdf,3
+Which asset had the lowest return and the largest drawdown?,"YESBANK.NS, with a -9.25% annualized return and a -97.22% maximum drawdown",paper_revised.pdf,3
+Which policy achieved the highest net-of-tax return and Sharpe ratio?,"Equal weighting (1/N), with a 248.19% net return and a Sharpe ratio of 0.75",paper_revised.pdf,4
+What were the net total return and Sharpe ratio of XGBoost-MVO at the 15% cap?,101.20% net total return and a Sharpe ratio of 0.37,paper_revised.pdf,4
+How does the weight distance between MVO and XGBoost-MVO change as the per-asset cap is loosened?,"It grows from 8.5% at a 12% cap to 21.2% at 15% and 69.4% when the cap is removed",paper_revised.pdf,4
+What happens to historical-mean MVO's Sharpe ratio as the per-asset cap is loosened from 12% to 100%?,It falls steadily from 0.67 to 0.35,paper_revised.pdf,4
+What were HRP's net volatility and CVaR95?,19.58% volatility and -46.09% CVaR95,paper_revised.pdf,5
+Why should PPO's performance not be read as evidence of learned skill?,"Its weights differ from 1/N by only 3.0%, so it behaves like a near-equal-weight portfolio",paper_revised.pdf,5
+Which policy had the smallest loss during the COVID-19 crash?,"HRP, with a return of -22.98%",paper_revised.pdf,5
+How many percentage points of total return did HRP and PPO lose to taxes and transaction costs?,24.39 percentage points for HRP and 74.43 for PPO,paper_revised.pdf,5
+What were HRP's average and maximum cryptocurrency allocations?,5.52% on average and 7.31% at maximum,paper_revised.pdf,5
+How is the tax model simplified in the portfolio study?,"It settles tax by calendar year instead of the Indian financial year, treats TDS as a cost although it is creditable, omits slippage, and allows a short-lived negative cash balance",paper_revised.pdf,6
+What was the median end-to-end latency of pure MLKEM768 in the layered TLS study?,I don't know based on the provided documents.,,
+At how many transactions per second did the PQC-enabled Nginx server reach its breaking point?,I don't know based on the provided documents.,,
+What handshake latency was measured with Falcon certificates?,I don't know based on the provided documents.,,
+What was the measured median handshake time with an initial congestion window of 20 segments?,I don't know based on the provided documents.,,
+What was the measured post-quantum handshake latency over QUIC?,I don't know based on the provided documents.,,
+How much does a Keysight CyPerf license cost?,I don't know based on the provided documents.,,
+What was the NIFTY 50 index return over the backtest period?,I don't know based on the provided documents.,,
+What percentage of the portfolio was allocated to gold?,I don't know based on the provided documents.,,
+What net return did the HRP portfolio earn in 2025?,I don't know based on the provided documents.,,
+How many hours did it take to train the LSTM models?,I don't know based on the provided documents.,,
+What is the current RBI repo rate?,I don't know based on the provided documents.,,
+What is the minimum wage in Karnataka?,I don't know based on the provided documents.,,

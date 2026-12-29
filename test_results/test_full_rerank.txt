@@ -1,0 +1,1082 @@
+Note: "2603.11006v2 1.pdf" in questions.csv is matched to the file "2603.11006v2.pdf".
+Note: "main 2.pdf" in questions.csv is matched to the file "main (2).pdf".
+
+===== [1/89] Which organizations are the authors of the layered TLS 1.3 performance analysis paper affiliated with?
+  Retrieval: no  (expected 2603.11006v2 1.pdf p. 1; got 2603.11006v2.pdf p. 23, 2603.11006v2.pdf p. 26, 2603.11006v2.pdf p. 26, 2603.11006v2.pdf p. 26)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  I don't know based on the provided documents.             | Telefonica Innovación Digital, Keysight Technologies and
+                                                            | Universidad Carlos III de Madrid
+  LLM judge: no
+
+===== [2/89] How many requests were made in the layered TLS 1.3 study per performance test and in total?
+  Retrieval: no  (expected 2603.11006v2 1.pdf p. 2; got 2603.11006v2.pdf p. 23, 2603.11006v2.pdf p. 8, 2603.11006v2.pdf p. 1, 2603.11006v2.pdf p. 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The passages state that the load test was run at up to    | About 30K requests per performance test and around 1
+  100 transactions per second [Layered Performance Analysis | million requests in total
+  of TLS 1.3 Handshakes, p. 1] and that the study was       | 
+  conducted under load conditions of 100 requests per       | 
+  second [Layered Performance Analysis of TLS 1.3           | 
+  Handshakes, p. 23]. They also state that more than thirty | 
+  experiments were performed [Layered Performance Analysis  | 
+  of TLS 1.3 Handshakes, p. 1]. However, the passages do    | 
+  not give the number of requests made per performance test | 
+  or the total number of requests across all experiments.   | 
+  LLM judge: no
+
+===== [3/89] By what year does the NSA's CNSA 2.0 guidance require national security systems to adopt ML-KEM for key establishment?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 2, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The NSA's CNSA 2.0 guidance requires all national         | 2030
+  security systems to adopt ML-KEM for key establishment by | 
+  2030 [Layered Performance Analysis of TLS 1.3 Handshakes, | 
+  p. 2].                                                    | 
+  LLM judge: yes
+
+===== [4/89] What are the five layers used to decompose HTTP-over-TLS latency in the layered analysis?
+  Retrieval: no  (expected 2603.11006v2 1.pdf p. 4; got 2603.11006v2.pdf p. 1, 2603.11006v2.pdf p. 2, 2603.11006v2.pdf p. 1, 2603.11006v2.pdf p. 8)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The five layers used to decompose the HTTP-over-TLS       | TCP handshake, TCP-to-TLS delay, TLS handshake, TLS-to-
+  transaction are: the TCP handshake, the intermediate      | Application delay and Application response
+  TCP–TLS layer, the TLS handshake, the intermediate TLS    | 
+  layer, and the HTTP application layer [Layered            | 
+  Performance Analysis of TLS 1.3 Handshakes, p. 1]. The    | 
+  paper also describes these as five protocol phases        | 
+  comprising three typical TLS layers (TCP, TLS, App) plus  | 
+  the intermediate TCP-TLS and TLS-App phases [Layered      | 
+  Performance Analysis of TLS 1.3 Handshakes, p. 1][Layered | 
+  Performance Analysis of TLS 1.3 Handshakes, p. 2].        | 
+  LLM judge: yes
+
+===== [5/89] What happens on the client during the TCP-to-TLS delay?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 4, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  During the TCP-to-TLS delay, the client initializes the   | The client initializes the TLS context, generates the
+  TLS context, generates the ephemeral key-exchange         | ephemeral key-exchange material and serializes the
+  material for every group offered in the ClientHello, and  | ClientHello
+  serializes the ClientHello [Layered Performance Analysis  | 
+  of TLS 1.3 Handshakes, p. 4]. This interval captures the  | 
+  cost of TLS context initialization and ClientHello        | 
+  construction [Layered Performance Analysis of TLS 1.3     | 
+  Handshakes, p. 13].                                       | 
+  LLM judge: yes
+
+===== [6/89] When did Google Chrome enable hybrid post-quantum key exchange by default?
+  Retrieval: no  (expected 2603.11006v2 1.pdf p. 4; got main (2).pdf p. 1, 2603.11006v2.pdf p. 1, 2603.11006v2.pdf p. 25, main (2).pdf p. 7)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  I don't know based on the provided documents.             | In Chrome 124, April 2024
+  LLM judge: no
+
+===== [7/89] Which versions of Nginx, OpenSSL, liboqs and the OQS provider were used on the server in the layered TLS study?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 6, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The server used Nginx 1.27.3, compiled from source        | Nginx 1.27.3, OpenSSL 3.4.0, liboqs 0.12.0 and OQS
+  against a custom build of OpenSSL 3.4.0 integrated with   | provider 0.8.0
+  liboqs 0.12.0 and the OQS provider 0.8.0 [Layered         | 
+  Performance Analysis of TLS 1.3 Handshakes, p. 6]. The    | 
+  OQS provider version 0.8.0 and Nginx 1.27.3 are also      | 
+  listed in the configuration summary [Layered Performance  | 
+  Analysis of TLS 1.3 Handshakes, p. 9], and the OpenSSL    | 
+  3.4.0 and liboqs 0.12.0 versions are confirmed in the     | 
+  reproducibility section [Layered Performance Analysis of  | 
+  TLS 1.3 Handshakes, p. 9].                                | 
+  LLM judge: yes
+
+===== [8/89] Which tool generated the client traffic in the layered TLS 1.3 study?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 6, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The passages do not name the traffic generation tool. The | Keysight CyPerf
+  only related statement is that the client workloads       | 
+  consisted of concurrent virtual users executing stateful  | 
+  HTTP transactions at a sustained rate of 100 TPS, and     | 
+  that this rate was "well below the traffic generation     | 
+  tool's capability" [Layered Performance Analysis of TLS   | 
+  1.3 Handshakes, p. 6]. The tool itself is not identified  | 
+  in the provided text.                                     | 
+  LLM judge: no
+
+===== [9/89] What backend response configurations were tested in the layered TLS study?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 7, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  Three backend response configurations were tested per     | Direct (minimal response body), 4 KB response body and 40
+  algorithm: (i) direct (minimal response body), (ii) 4KB   | KB response body
+  response body, and (iii) 40KB response body [Layered      | 
+  Performance Analysis of TLS 1.3 Handshakes, p. 7]. The    | 
+  response body size refers to the length of the HTTP       | 
+  payload returned by the backend server, relayed by the    | 
+  Nginx reverse proxy, to the client in the application-    | 
+  data TLS records that follow the handshake [Layered       | 
+  Performance Analysis of TLS 1.3 Handshakes, p. 7].        | 
+  LLM judge: yes
+
+===== [10/89] How is Glass's delta calculated in the layered TLS study?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 8, found at rank 4)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  I don't know based on the provided documents.             | The difference between the PQC and x25519 means divided
+                                                            | by the standard deviation of the x25519 baseline
+  LLM judge: no
+
+===== [11/89] Why did the layered TLS study need to export the SSLKEYLOGFILE for each test run?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 8, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The study needed to export the SSLKEYLOGFILE for each     | To decrypt the packet captures and reliably correlate
+  test run because TLS key material (session/master keys)   | requests across the TCP, TLS and HTTP boundaries
+  must be exported this way; without it, packet-level       | 
+  decryption and reliable request-level correlation across  | 
+  TCP/TLS/HTTP boundaries is not possible [Layered          | 
+  Performance Analysis of TLS 1.3 Handshakes, p. 8]. CyPerf | 
+  exports the SSLKEYLOGFILE together with the associated    | 
+  packet capture, and these captures were then processed by | 
+  a custom Python script that decrypts and parses each TCP  | 
+  stream to extract per-connection timestamps at protocol   | 
+  boundaries [Layered Performance Analysis of TLS 1.3       | 
+  Handshakes, p. 8].                                        | 
+  LLM judge: yes
+
+===== [12/89] Which key exchange groups were compared in the layered TLS study?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 8, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The layered TLS 1.3 study compared three categories of    | x25519 (classical), x25519_MLKEM512 and x25519_MLKEM768
+  key exchange groups: classical (x25519, Curve25519 ECDH), | (hybrid), and MLKEM512 and MLKEM1024 (pure post-quantum)
+  hybrid (x25519_MLKEM512 and x25519_MLKEM768, combining    | 
+  classical ECDH with ML-KEM), and pure post-quantum        | 
+  (MLKEM512 and MLKEM1024, ML-KEM only) [Layered            | 
+  Performance Analysis of TLS 1.3 Handshakes, p. 8]. The    | 
+  study also described these configurations as classical    | 
+  (x25519), hybrid (x25519+ML-KEM), and pure post-quantum   | 
+  (ML-KEM) [Layered Performance Analysis of TLS 1.3         | 
+  Handshakes, p. 23].                                       | 
+  LLM judge: yes
+
+===== [13/89] Why was 0-RTT mode excluded from the layered TLS study?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 9, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  According to the passage, 0-RTT mode was deliberately     | To isolate and measure the full cryptographic overhead of
+  excluded to isolate and measure the full cryptographic    | each algorithm without amortization
+  overhead of each algorithm without amortization [Layered  | 
+  Performance Analysis of TLS 1.3 Handshakes, p. 9]. The    | 
+  study focused on the 1-RTT full handshake mode to measure | 
+  the unmitigated impact of PQC on initial connection       | 
+  establishment [Layered Performance Analysis of TLS 1.3    | 
+  Handshakes, p. 3].                                        | 
+  LLM judge: yes
+
+===== [14/89] What was the median TCP-to-TLS delay for x25519 and x25519_MLKEM768 with a 4 KB response?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 11, found at rank 2)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The passages give the median (p50) TCP-to-TLS delay for   | 0.294 ms for x25519 and 1.903 ms for x25519_MLKEM768
+  x25519 with a 4KB response as 0.294 ms [Layered           | 
+  Performance Analysis of TLS 1.3 Handshakes, p. 11]. The   | 
+  median for x25519_MLKEM768 with a 4KB response is not     | 
+  stated in the passages; the table cuts off after the      | 
+  x25519 (4KB) row for the TCP-to-TLS delay.                | 
+  LLM judge: no
+
+===== [15/89] What was the p95 TLS handshake latency of MLKEM512 with a 4 KB response in the layered TLS study?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 11, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The passages do not give a p95 TLS handshake latency for  | 9.999 ms
+  MLKEM512 specifically. Figure 5 (on p. 14) illustrates    | 
+  p95 TLS handshake latency per algorithm, but the numeric  | 
+  value for MLKEM512 is not stated in the text provided.    | 
+  The p95 values listed on p. 11 are for TCP-layer          | 
+  handshake timings, not the full TLS handshake, and p. 22  | 
+  reports only median end-to-end latency for MLKEM512       | 
+  (18.92 ms, +14.4%), not p95.  I don't know based on the   | 
+  provided documents.                                       | 
+  LLM judge: no
+
+===== [16/89] How could a TLS library reduce the post-quantum TCP-to-TLS overhead?
+  Retrieval: no  (expected 2603.11006v2 1.pdf p. 13; got 2603.11006v2.pdf p. 23, 2603.11006v2.pdf p. 25, 2603.11006v2.pdf p. 1, main (2).pdf p. 2)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The passages do not describe any specific method by which | By precomputing the ephemeral ClientHello key shares
+  a TLS library could reduce the post-quantum TCP-to-TLS    | ahead of connection establishment (for example by keeping
+  overhead. They state that this delay rose from a median   | a small pool of ready-to-use key shares)
+  of 0.294 ms with X25519 to 1.73–1.90 ms with post-quantum | 
+  variants, a 6× increase, and that this is the only layer  | 
+  where the PQC overhead is unambiguously significant       | 
+  [Layered Performance Analysis of TLS 1.3 Handshakes, p.   | 
+  23]. They also mention a planned direction: fine-grained  | 
+  profiling of the individual cryptographic operations      | 
+  within the TCP-to-TLS layer (ephemeral key-pair           | 
+  generation, encapsulation, and decapsulation), to         | 
+  attribute the client-side overhead to specific primitives | 
+  and identify concrete targets for code-level optimization | 
+  [Layered Performance Analysis of TLS 1.3 Handshakes, p.   | 
+  25]. That is a proposed analysis to find optimization     | 
+  targets, not a stated reduction technique, so I can't     | 
+  answer how a library would reduce the overhead from these | 
+  documents.                                                | 
+  LLM judge: no
+
+===== [17/89] What was the median (p50) TCP-to-TLS overhead factor for x25519_MLKEM768?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 16, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The median (p50) TCP-to-TLS overhead factor for           | 6.47
+  x25519_MLKEM768 was 6.47 [Layered Performance Analysis of | 
+  TLS 1.3 Handshakes, p. 16].                               | 
+  LLM judge: yes
+
+===== [18/89] What share of total end-to-end connection time did the post-quantum cryptographic penalty account for in the layered TLS study?
+  Retrieval: no  (expected 2603.11006v2 1.pdf p. 17; got 2603.11006v2.pdf p. 15, 2603.11006v2.pdf p. 1, 2603.11006v2.pdf p. 15, 2603.11006v2.pdf p. 6)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  I don't know based on the provided documents.             | 6-14%
+  LLM judge: no
+
+===== [19/89] How did the median application response latency for x25519 change when the response body grew from 4 KB to 40 KB?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 18, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The median application response latency for x25519 rose   | It rose from 9.07 ms to 12.03 ms (+32.7%)
+  from 9.07 ms to 12.03 ms, an increase of 32.7%, when the  | 
+  response body grew from 4 KB to 40 KB [Layered            | 
+  Performance Analysis of TLS 1.3 Handshakes, p. 18]. This  | 
+  increase is attributed entirely to the larger payload     | 
+  transfer and end-to-end network path delay, with no       | 
+  interaction with the cryptographic algorithm observed     | 
+  [Layered Performance Analysis of TLS 1.3 Handshakes, p.   | 
+  18]. The application layer grows proportionally with      | 
+  payload size, while the cryptographic layers remain       | 
+  unchanged [Layered Performance Analysis of TLS 1.3        | 
+  Handshakes, p. 24].                                       | 
+  LLM judge: yes
+
+===== [20/89] What was the mean client CPU utilization for x25519 and x25519_MLKEM768 in the layered TLS study?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 20, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  From the mean CPU utilization table, the mean client CPU  | 3.72% for x25519 and 8.71% for x25519_MLKEM768
+  utilization was 3.72% for x25519 [Layered Performance     | 
+  Analysis of TLS 1.3 Handshakes, p. 20] and 8.71% for      | 
+  x25519_MLKEM768 [Layered Performance Analysis of TLS 1.3  | 
+  Handshakes, p. 20].                                       | 
+  LLM judge: yes
+
+===== [21/89] What is the client key_share size for MLKEM1024?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 20, found at rank 2)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The client key_share size for MLKEM1024 is 1568 bytes     | 1568 bytes
+  [Layered Performance Analysis of TLS 1.3 Handshakes, p.   | 
+  20]. This is consistent with the statement that network   | 
+  traffic scales from 32 bytes for x25519 up to 1568 bytes  | 
+  for MLKEM1024 [Layered Performance Analysis of TLS 1.3    | 
+  Handshakes, p. 21].                                       | 
+  LLM judge: yes
+
+===== [22/89] Why is the server-side cost of ML-KEM key exchange small in TLS 1.3?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 21, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The server-side cost is small because of the              | The server performs only a single, comparatively
+  computational asymmetry of ML-KEM key exchange in TLS     | inexpensive encapsulation, while the client does the
+  1.3. In the ephemeral ML-KEM design, the client generates | heavier key generation and decapsulation
+  a fresh ephemeral KEM key pair and sends its public key   | 
+  in the ClientHello key_share, then decapsulates the       | 
+  shared secret upon receiving the ServerHello, while the   | 
+  server performs only a limited set of operations [Layered | 
+  Performance Analysis of TLS 1.3 Handshakes, p. 21]. The   | 
+  modest server-side variation is therefore expected rather | 
+  than anomalous [Layered Performance Analysis of TLS 1.3   | 
+  Handshakes, p. 21].  Consistent with this, server-side    | 
+  CPU remains within a narrow range (about 14–15%) under    | 
+  PQC, while client-side CPU roughly doubles [Layered       | 
+  Performance Analysis of TLS 1.3 Handshakes, p. 24]. The   | 
+  cost of PQC is driven primarily by client-side key        | 
+  material generation and ClientHello construction [Layered | 
+  Performance Analysis of TLS 1.3 Handshakes, p. 23].       | 
+  LLM judge: yes
+
+===== [23/89] What was the median end-to-end latency for x25519 with a 4 KB response?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 22, found at rank 3)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The median end-to-end latency for x25519 under the 4KB    | 16.54 ms
+  backend scenario was 16.54ms (SD=4.93ms) [Layered         | 
+  Performance Analysis of TLS 1.3 Handshakes, p. 22].       | 
+  LLM judge: yes
+
+===== [24/89] Which configuration had the highest median end-to-end latency in the 4 KB scenario of the layered TLS study?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 22, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  Among the configurations reported for the 4KB backend     | x25519_MLKEM512, at 20.26 ms (+22.5% over x25519)
+  scenario, the highest median end-to-end latency was for   | 
+  MLKEM1024, at 19.16ms [Layered Performance Analysis of    | 
+  TLS 1.3 Handshakes, p. 22]. However, the listed figures   | 
+  show x25519_MLKEM512 at 20.26ms, which is higher, so the  | 
+  highest median end-to-end latency was x25519_MLKEM512 at  | 
+  20.26ms (+22.5%) [Layered Performance Analysis of TLS 1.3 | 
+  Handshakes, p. 22].                                       | 
+  LLM judge: yes
+
+===== [25/89] Which AI tool did the authors of the layered TLS study disclose using?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 25, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The authors disclosed using GitHub Copilot, an AI coding  | GitHub Copilot
+  assistant powered by large language models [Layered       | 
+  Performance Analysis of TLS 1.3 Handshakes, p. 25]. It    | 
+  was used for script development (co-developing the data-  | 
+  reduction tool pcap_layer_analysis.py) and for paper      | 
+  drafting as a writing aid [Layered Performance Analysis   | 
+  of TLS 1.3 Handshakes, p. 25].                            | 
+  LLM judge: yes
+
+===== [26/89] Which project and funding programme supported the layered TLS study?
+  Retrieval: no  (expected 2603.11006v2 1.pdf p. 25; got 2603.11006v2.pdf p. 4, 2603.11006v2.pdf p. 2, 2603.11006v2.pdf p. 5, 2603.11006v2.pdf p. 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  I don't know based on the provided documents.             | The PQNEXT project, funded by the European Union's
+                                                            | Horizon Europe programme (Grant Agreement No. 101225759)
+  LLM judge: no
+
+===== [27/89] How many TLS 1.3 connections were measured in the slow and lossy networks study?
+  Retrieval: yes (expected main 2.pdf p. 1, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The study measured 6,600 TLS 1.3 connections in total     | 6,600
+  [Post-Quantum TLS 1.3 on Slow and Lossy Networks, p. 1].  | 
+  Of these, 6,000 came from the main experiment, which      | 
+  covered all 20 combinations of configuration and network  | 
+  with 300 measured iterations each [Post-Quantum TLS 1.3   | 
+  on Slow and Lossy Networks, p. 3], and 600 came from the  | 
+  control experiment, which repeated the normal and slow    | 
+  networks with 60 iterations [Post-Quantum TLS 1.3 on Slow | 
+  and Lossy Networks, p. 3]. All 6,600 measured connections | 
+  succeeded [Post-Quantum TLS 1.3 on Slow and Lossy         | 
+  Networks, p. 4].                                          | 
+  LLM judge: yes
+
+===== [28/89] How much did hybrid key exchange (X25519MLKEM768) add to the median handshake without network impairment in the slow and lossy networks study?
+  Retrieval: yes (expected main 2.pdf p. 1, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  Hybrid key exchange (X25519MLKEM768) added 0.12 ms to the | 0.12 ms
+  median handshake without impairment [Post-Quantum TLS 1.3 | 
+  on Slow and Lossy Networks, p. 1].                        | 
+  LLM judge: yes
+
+===== [29/89] Why does key exchange need to be replaced with post-quantum algorithms sooner than signatures?
+  Retrieval: yes (expected main 2.pdf p. 1, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  Key exchange needs to be replaced sooner because an       | An attacker can record encrypted traffic today and
+  attacker can record encrypted traffic today and decrypt   | decrypt it once a quantum computer exists, whereas a
+  it once a quantum computer exists, so key exchange has to | signature only has to resist forgery while the connection
+  be replaced well before that day [Post-Quantum TLS 1.3 on | is being made
+  Slow and Lossy Networks, p. 1]. A signature, by contrast, | 
+  only has to resist forgery while the connection is being  | 
+  made [Post-Quantum TLS 1.3 on Slow and Lossy Networks, p. | 
+  1].                                                       | 
+  LLM judge: yes
+
+===== [30/89] What are the five configurations compared in the slow and lossy networks study?
+  Retrieval: yes (expected main 2.pdf p. 3, found at rank 2)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The passages do not list five configurations. They        | Classical, Hybrid, PQ-KEX, PQ-ML-DSA and PQ-SLH-DSA
+  describe four network conditions (normal, slow, lossy,    | 
+  and slow+lossy) [Post-Quantum TLS 1.3 on Slow and Lossy   | 
+  Networks, p. 3], and they mention the Classical           | 
+  configuration and PQ-SLH-DSA [Post-Quantum TLS 1.3 on     | 
+  Slow and Lossy Networks, p. 5], [Post-Quantum TLS 1.3 on  | 
+  Slow and Lossy Networks, p. 7]. They do not identify a    | 
+  complete set of five configurations.                      | 
+  LLM judge: no
+
+===== [31/89] What are the delay and round-trip time of the slow network in the post-quantum TLS study?
+  Retrieval: no  (expected main 2.pdf p. 3; got main (2).pdf p. 2, main (2).pdf p. 7, main (2).pdf p. 6, main (2).pdf p. 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The passages do not state a specific delay or round-trip  | 100 ms delay in each direction, giving a round-trip time
+  time for the slow network. They mention that a lost       | of 200 ms
+  packet's cost grows with round-trip time [Post-Quantum    | 
+  TLS 1.3 on Slow and Lossy Networks, p. 6], and that the   | 
+  median handshake under delay was 205 ms with ECDSA and    | 
+  409 ms with ML-DSA-65 [Post-Quantum TLS 1.3 on Slow and   | 
+  Lossy Networks, p. 1], but the emulated delay value and   | 
+  round-trip time of the slow network are not given.        | 
+  LLM judge: no
+
+===== [32/89] What packet loss was applied in the lossy network condition?
+  Retrieval: no  (expected main 2.pdf p. 3; got main (2).pdf p. 1, main (2).pdf p. 7, main (2).pdf p. 2, main (2).pdf p. 6)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The passages state that 2 % packet loss was applied,      | 2% independent random loss in each direction
+  separately and together with 100 ms one-way delay [Post-  | 
+  Quantum TLS 1.3 on Slow and Lossy Networks, p. 1]. The    | 
+  lossy network is described as one where packets were      | 
+  lost, and the measurements used 2 % loss [Post-Quantum    | 
+  TLS 1.3 on Slow and Lossy Networks, p. 1].                | 
+  LLM judge: yes
+
+===== [33/89] How many bytes can the server send in one and in two rounds with an initial congestion window of ten segments?
+  Retrieval: yes (expected main 2.pdf p. 3, found at rank 2)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  According to the passage, with W0 = 10 and M = 1,448      | 14,480 bytes in one round and 43,440 bytes in two rounds
+  bytes, the server can send 14,480 bytes in one round and  | 
+  43,440 bytes in two rounds [Post-Quantum TLS 1.3 on Slow  | 
+  and Lossy Networks, p. 3].                                | 
+  LLM judge: yes
+
+===== [34/89] How did the control experiment differ from the main experiment in the slow and lossy networks study?
+  Retrieval: yes (expected main 2.pdf p. 3, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The control experiment differed from the main experiment  | The server certificate was signed directly by the root,
+  in the certificate chain. The main experiment (Experiment | so no intermediate certificate was sent (short chain)
+  1) covered all 20 combinations of configuration and       | 
+  network with 300 measured iterations each, and the server | 
+  sent its own certificate plus one intermediate            | 
+  certificate (full chain) [Post-Quantum TLS 1.3 on Slow    | 
+  and Lossy Networks, p. 3]. The control experiment         | 
+  (Experiment 2) repeated only the normal and slow          | 
+  networks, with 60 iterations each, and the server         | 
+  certificate was signed directly by the root, so no        | 
+  intermediate was sent (short chain) [Post-Quantum TLS 1.3 | 
+  on Slow and Lossy Networks, p. 3]. The control experiment | 
+  was designed to change only the certificate chain,        | 
+  testing the proposed cause of the latency [Post-Quantum   | 
+  TLS 1.3 on Slow and Lossy Networks, p. 1]. Its result was | 
+  that a shorter chain with the same algorithms removed the | 
+  ML-DSA penalty completely [Post-Quantum TLS 1.3 on Slow   | 
+  and Lossy Networks, p. 1].                                | 
+  LLM judge: yes
+
+===== [35/89] What hardware and OpenSSL version were used in the slow and lossy networks study?
+  Retrieval: yes (expected main 2.pdf p. 4, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The experiments ran on an Apple M5 computer (10 cores, 16 | An Apple M5 computer (10 cores, 16 GB) running a Linux
+  GB) in a Linux 7.0 ARM64 virtual machine with Ubuntu      | ARM64 virtual machine with OpenSSL 4.1.0
+  26.04 and OpenSSL 4.1.0, using only its built-in provider | 
+  [Post-Quantum TLS 1.3 on Slow and Lossy Networks, p. 4].  | 
+  LLM judge: yes
+
+===== [36/89] Why was the first run of Experiment 1 discarded in the slow and lossy networks study?
+  Retrieval: yes (expected main 2.pdf p. 4, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The first run of Experiment 1 was discarded before        | An unrelated software build was running on the same
+  analysis because an unrelated software build was running  | computer
+  on the same computer, and it was repeated on the idle     | 
+  machine [Post-Quantum TLS 1.3 on Slow and Lossy Networks, | 
+  p. 4].                                                    | 
+  LLM judge: yes
+
+===== [37/89] What was the median handshake time for PQ-ML-DSA and PQ-SLH-DSA on the slow network?
+  Retrieval: yes (expected main 2.pdf p. 4, found at rank 4)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The passages do not give the median handshake time for    | 409.5 ms for PQ-ML-DSA and 615.1 ms for PQ-SLH-DSA
+  PQ-ML-DSA or PQ-SLH-DSA as absolute values. They only     | 
+  report differences and relationships. Fig. 4 shows median | 
+  handshake time on the slow network plotted against server | 
+  bytes, but the passage text does not state the specific   | 
+  medians for those algorithms [Post-Quantum TLS 1.3 on     | 
+  Slow and Lossy Networks, p. 5].  The passages do state    | 
+  that PQ-SLH-DSA dropped from two additional round trips   | 
+  to one on the slow network, as predicted [Post-Quantum    | 
+  TLS 1.3 on Slow and Lossy Networks, p. 5]. They also      | 
+  state that, without impairment, PQ-ML-DSA added 0.18 ms   | 
+  and PQ-SLH-DSA added 9.4 ms [Post-Quantum TLS 1.3 on Slow | 
+  and Lossy Networks, p. 4]. Those figures are not the      | 
+  slow-network medians, however.                            | 
+  LLM judge: no
+
+===== [38/89] Is the added latency on the slow network caused by key exchange or by authentication?
+  Retrieval: yes (expected main 2.pdf p. 4, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The added latency is caused by authentication, not key    | Authentication, not key exchange
+  exchange. On the slow network, the client's median        | 
+  certificate-checking time was 1.2 ms for Classical, 1.1   | 
+  ms for PQ-KEX, 205.5 ms for PQ-ML-DSA, and 411.0 ms for   | 
+  PQ-SLH-DSA [Post-Quantum TLS 1.3 on Slow and Lossy        | 
+  Networks, p. 4]. Because PQ-KEX and PQ-ML-DSA differ only | 
+  in their certificates, the added latency is attributed to | 
+  authentication rather than key exchange [Post-Quantum TLS | 
+  1.3 on Slow and Lossy Networks, p. 4].                    | 
+  LLM judge: yes
+
+===== [39/89] How many bytes does PQ-ML-DSA send with the full certificate chain and by how much does this exceed the first window?
+  Retrieval: yes (expected main 2.pdf p. 4, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  PQ-ML-DSA sends 15,701 bytes with the full chain [Post-   | 15,701 bytes, which is 1,221 bytes more than the first
+  Quantum TLS 1.3 on Slow and Lossy Networks, p. 4]. The    | window can hold
+  first window can hold 1,221 fewer bytes than that, so the | 
+  full chain exceeds it by 1,221 bytes [Post-Quantum TLS    | 
+  1.3 on Slow and Lossy Networks, p. 4]. The passage on     | 
+  page 6 describes this as about 8 % over the limit [Post-  | 
+  Quantum TLS 1.3 on Slow and Lossy Networks, p. 6].        | 
+  LLM judge: yes
+
+===== [40/89] What was the median PQ-ML-DSA handshake time on the slow network with the short certificate chain?
+  Retrieval: yes (expected main 2.pdf p. 4, found at rank 2)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  I don't know based on the provided documents.             | 207.8 ms, matching Classical at 207.9 ms
+  LLM judge: no
+
+===== [41/89] How long did building the ClientHello take for Classical and Hybrid on the normal network in the slow and lossy networks study?
+  Retrieval: yes (expected main 2.pdf p. 4, found at rank 2)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  Building the ClientHello took a median of 0.071 ms for    | A median of 0.071 ms for Classical and 0.115 ms for
+  Classical and 0.115 ms for Hybrid on the normal network   | Hybrid
+  [Post-Quantum TLS 1.3 on Slow and Lossy Networks, p. 4].  | 
+  LLM judge: yes
+
+===== [42/89] What percentage of Classical and PQ-SLH-DSA connections needed a retransmission on the slow+lossy network?
+  Retrieval: yes (expected main 2.pdf p. 5, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  On the slow+lossy network, 8.7% of Classical connections  | 8.7% of Classical and 41.3% of PQ-SLH-DSA connections
+  and 41.3% of PQ-SLH-DSA connections needed a              | 
+  retransmission [Post-Quantum TLS 1.3 on Slow and Lossy    | 
+  Networks, p. 5].                                          | 
+  LLM judge: yes
+
+===== [43/89] By what factor did post-quantum key exchange, ML-DSA certificates and SLH-DSA certificates increase the data volume per handshake?
+  Retrieval: yes (expected main 2.pdf p. 5, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  Post-quantum key exchange increased the data volume by a  | 2.6 for post-quantum key exchange, 12 for ML-DSA
+  factor of 2.6, ML-DSA certificates by a factor of 12, and | certificates and 39 for SLH-DSA certificates
+  SLH-DSA certificates by a factor of 39 [Post-Quantum TLS  | 
+  1.3 on Slow and Lossy Networks, p. 5].                    | 
+  LLM judge: yes
+
+===== [44/89] What was the interaction between delay and loss for PQ-SLH-DSA?
+  Retrieval: no  (expected main 2.pdf p. 6; got main (2).pdf p. 5, main (2).pdf p. 4, main (2).pdf p. 5, main (2).pdf p. 7)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  Delay and loss together cost more than the sum of their   | +127.5 ms, with a 95% interval of +92.8 to +169.2 ms
+  separate effects [Post-Quantum TLS 1.3 on Slow and Lossy  | 
+  Networks, p. 7]. The passages also state that PQ-SLH-     | 
+  DSA's handshake required two additional round trips under | 
+  the slow+lossy condition, and that this was the result of | 
+  the server's flight size relative to TCP's initial        | 
+  congestion window [Post-Quantum TLS 1.3 on Slow and Lossy | 
+  Networks, p. 7]. However, the passages do not explicitly  | 
+  break down the separate delay-only and loss-only effects  | 
+  specifically for PQ-SLH-DSA, so the exact size of the     | 
+  interaction for that algorithm is not stated.             | 
+  LLM judge: no
+
+===== [45/89] What are the public key and signature sizes of ML-DSA-65?
+  Retrieval: yes (expected main 2.pdf p. 6, found at rank 2)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The passages state that the ML-DSA-65 signature is 3,309  | A 1,952-byte public key and a 3,309-byte signature
+  bytes [Post-Quantum TLS 1.3 on Slow and Lossy Networks,   | 
+  p. 1]. Table VIII lists ML-DSA-65 with a public key (pk)  | 
+  size of 1,952 bytes and a signature (sig) size of 3,309   | 
+  bytes [Post-Quantum TLS 1.3 on Slow and Lossy Networks,   | 
+  p. 6].                                                    | 
+  LLM judge: yes
+
+===== [46/89] How long does one SLH-DSA-128f signing operation take?
+  Retrieval: yes (expected main 2.pdf p. 6, found at rank 2)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  According to Table VIII, one SLH-DSA-128f signing         | A median of 8.452 ms
+  operation takes 8.452 ms [Post-Quantum TLS 1.3 on Slow    | 
+  and Lossy Networks, p. 6]. The passage on page 4 also     | 
+  notes that this is close to the 8.5 ms that one SLH-      | 
+  DSA-128f signature takes on the test machine [Post-       | 
+  Quantum TLS 1.3 on Slow and Lossy Networks, p. 4].        | 
+  LLM judge: yes
+
+===== [47/89] How can operators keep the server flight below the initial congestion window?
+  Retrieval: no  (expected main 2.pdf p. 6; got main (2).pdf p. 7, main (2).pdf p. 7, main (2).pdf p. 3, main (2).pdf p. 2)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  I don't know based on the provided documents.             | Use shorter certificate chains, a larger initial window
+                                                            | or certificate compression
+  LLM judge: no
+
+===== [48/89] What initial window size would already hold the full ML-DSA flight according to the model?
+  Retrieval: yes (expected main 2.pdf p. 6, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  According to the passage, a window of 11 segments would   | 11 segments (not verified experimentally)
+  already hold the full ML-DSA flight. The authors note     | 
+  that they did not verify this [Post-Quantum TLS 1.3 on    | 
+  Slow and Lossy Networks, p. 6].                           | 
+  LLM judge: yes
+
+===== [49/89] What does the slow and lossy networks study suggest for a migration to post-quantum TLS?
+  Retrieval: yes (expected main 2.pdf p. 7, found at rank 3)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The passages suggest that post-quantum key exchange has   | Introduce hybrid key exchange first, and treat the
+  little practical cost, while post-quantum certificates do | certificate chain size as a design parameter when
+  add latency on slow and lossy networks. Specifically,     | signatures follow
+  post-quantum key exchange was nearly free, at most 0.13   | 
+  ms at the median without delay and not measurable with    | 
+  delay [Post-Quantum TLS 1.3 on Slow and Lossy Networks,   | 
+  p. 7]. Post-quantum certificates were not free: with a    | 
+  certificate chain of ordinary structure, ML-DSA-65 cost   | 
+  one additional round trip and SLH-DSA-128f two [Post-     | 
+  Quantum TLS 1.3 on Slow and Lossy Networks, p. 7].  The   | 
+  passages also note that the median delay between the TCP  | 
+  and TLS handshakes rose from 0.294 ms with X25519 to      | 
+  1.73–1.90 ms with post-quantum groups, while the TLS      | 
+  message exchange itself was effectively independent of    | 
+  the algorithm [Post-Quantum TLS 1.3 on Slow and Lossy     | 
+  Networks, p. 2].  The passages do not explicitly state a  | 
+  migration recommendation, so beyond these measured costs  | 
+  I don't know based on the provided documents.             | 
+  LLM judge: no
+
+===== [50/89] Which university are the authors of the Indian equities and cryptocurrencies portfolio paper from?
+  Retrieval: yes (expected paper_revised.pdf p. 1, found at rank 2)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The authors are from the Vellore Institute of Technology  | Vellore Institute of Technology (VIT), Vellore, India
+  (VIT), Vellore, India, within the School of Computer      | 
+  Science and Engineering (SCOPE) [Portfolio Optimization   | 
+  of Indian Equities and Cryptocurrencies, p. 1].           | 
+  LLM judge: yes
+
+===== [51/89] Which six allocation policies are compared in the portfolio study?
+  Retrieval: yes (expected paper_revised.pdf p. 1, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The six allocation policies compared are: equal weighting | Equal weighting (1/N), Markowitz MVO, HRP, XGBoost-MVO,
+  (1/N), Markowitz mean-variance optimization (MVO),        | LSTM-MVO and PPO
+  Hierarchical Risk Parity (HRP), MVO driven by XGBoost     | 
+  forecasts, MVO driven by LSTM forecasts, and a Proximal   | 
+  Policy Optimization (PPO) agent [Portfolio Optimization   | 
+  of Indian Equities and Cryptocurrencies, p. 1]. The same  | 
+  six are also listed as equal weighting, Markowitz MVO,    | 
+  HRP, XGBoost-MVO, LSTM-MVO, and PPO-based DRL [Portfolio  | 
+  Optimization of Indian Equities and Cryptocurrencies, p.  | 
+  1].                                                       | 
+  LLM judge: yes
+
+===== [52/89] What per-asset and cryptocurrency caps do the three MVO variants share?
+  Retrieval: yes (expected paper_revised.pdf p. 1, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The three MVO variants share a 15% per-asset cap and a    | A 15% per-asset cap and a 10% aggregate cryptocurrency
+  10% aggregate cryptocurrency cap. [Portfolio Optimization | cap
+  of Indian Equities and Cryptocurrencies, p. 1]            | 
+  LLM judge: yes
+
+===== [53/89] What period does the portfolio backtest cover?
+  Retrieval: yes (expected paper_revised.pdf p. 2, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The backtest runs from November 9, 2017 to December 29,   | November 9, 2017 to December 29, 2023 (1,517 trading
+  2023 (1,517 trading days). [Portfolio Optimization of     | days)
+  Indian Equities and Cryptocurrencies, p. 2]               | 
+  LLM judge: yes
+
+===== [54/89] Why does the portfolio backtest start in November 2017?
+  Retrieval: yes (expected paper_revised.pdf p. 2, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The backtest starts in November 2017 because Ethereum     | It requires prices for all ten assets, and Ethereum data
+  data begin in November 2017, and the backtest requires    | begin in November 2017
+  prices for all ten assets. It therefore runs from         | 
+  November 9, 2017 to December 29, 2023 (1,517 trading      | 
+  days). [Portfolio Optimization of Indian Equities and     | 
+  Cryptocurrencies, p. 2]                                   | 
+  LLM judge: yes
+
+===== [55/89] Which two cryptocurrencies are in the portfolio study's asset universe?
+  Retrieval: yes (expected paper_revised.pdf p. 2, found at rank 2)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  I don't know based on the provided documents.             | Bitcoin (BTC-USD) and Ethereum (ETH-USD)
+  LLM judge: no
+
+===== [56/89] Why was the FinBERT sentiment feature excluded from the reported results?
+  Retrieval: yes (expected paper_revised.pdf p. 2, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The FinBERT sentiment feature was excluded because a      | It was applied to synthetic headlines that contain
+  complete dated news corpus was not available, so it was   | hindsight, because a complete dated news corpus was not
+  applied to synthetic headlines written to match known     | available
+  macroeconomic regimes, and such headlines contain         | 
+  hindsight [Portfolio Optimization of Indian Equities and  | 
+  Cryptocurrencies, p. 2].                                  | 
+  LLM judge: yes
+
+===== [57/89] How many times was the portfolio rebalanced in the base backtest?
+  Retrieval: yes (expected paper_revised.pdf p. 2, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The portfolio was rebalanced 51 times in the base         | 51 rebalances over 74 months
+  backtest, on each calendar month-end that is an NSE       | 
+  trading day, over 74 months [Portfolio Optimization of    | 
+  Indian Equities and Cryptocurrencies, p. 2].              | 
+  LLM judge: yes
+
+===== [58/89] What is the smallest feasible per-asset cap given eight equities and a 10% crypto cap?
+  Retrieval: yes (expected paper_revised.pdf p. 2, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The passage states that with eight equities, the          | 11.25%
+  constraint is feasible only if 8c + 0.10 ≥ 1, which gives | 
+  c ≥ 11.25% [Portfolio Optimization of Indian Equities and | 
+  Cryptocurrencies, p. 2].                                  | 
+  LLM judge: yes
+
+===== [59/89] What is the starting capital in the portfolio backtest?
+  Retrieval: yes (expected paper_revised.pdf p. 2, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The backtester starts with INR 10,00,000. [Portfolio      | INR 10,00,000
+  Optimization of Indian Equities and Cryptocurrencies, p.  | 
+  2]                                                        | 
+  LLM judge: yes
+
+===== [60/89] What TDS does the cost engine apply to cryptocurrency sales and from when?
+  Retrieval: yes (expected paper_revised.pdf p. 2, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  Cryptocurrency trades incur a 1% tax deducted at source   | 1% tax deducted at source on sales from July 1, 2022
+  (TDS) on sales from July 1, 2022 [Portfolio Optimization  | 
+  of Indian Equities and Cryptocurrencies, p. 2].           | 
+  LLM judge: yes
+
+===== [61/89] At what rates does the portfolio study tax short- and long-term equity gains?
+  Retrieval: yes (expected paper_revised.pdf p. 2, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  Short- and long-term equity gains are taxed at 15% and at | 15% on short-term gains and 10% on long-term gains above
+  10% above INR 1 lakh. [Portfolio Optimization of Indian   | INR 1 lakh
+  Equities and Cryptocurrencies, p. 2]                      | 
+  LLM judge: yes
+
+===== [62/89] What does the 1/N-C control portfolio hold?
+  Retrieval: yes (expected paper_revised.pdf p. 3, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The 1/N-C control holds 11.25% in each equity and 5% in   | 11.25% in each equity and 5% in each cryptocurrency
+  each cryptocurrency [Portfolio Optimization of Indian     | 
+  Equities and Cryptocurrencies, p. 3].                     | 
+  LLM judge: yes
+
+===== [63/89] What risk-free rate is used in the portfolio study?
+  Retrieval: yes (expected paper_revised.pdf p. 3, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The passages do not state a specific risk-free rate       | 6%
+  value. One passage notes that the reported returns are    | 
+  "Not adjusted for the risk-free rate" [Portfolio          | 
+  Optimization of Indian Equities and Cryptocurrencies, p.  | 
+  3], but no rate is given.                                 | 
+  LLM judge: no
+
+===== [64/89] How is the XGBoost model configured in the portfolio study?
+  Retrieval: yes (expected paper_revised.pdf p. 3, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The XGBoost model is configured with 50 trees and a depth | 50 trees with depth 3, trained on a rolling 504-day
+  of 3 [Portfolio Optimization of Indian Equities and       | window to predict the 20-day-forward return
+  Cryptocurrencies, p. 3]. For each asset and rebalance     | 
+  date, it is trained on a rolling 504-day window to        | 
+  predict the 20-day-forward return [Portfolio Optimization | 
+  of Indian Equities and Cryptocurrencies, p. 3]. The       | 
+  annualized prediction replaces µ in the optimization      | 
+  [Portfolio Optimization of Indian Equities and            | 
+  Cryptocurrencies, p. 3].                                  | 
+  LLM judge: yes
+
+===== [65/89] How many timesteps is the PPO agent trained for at each rebalance?
+  Retrieval: yes (expected paper_revised.pdf p. 3, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The PPO agent is retrained at each rebalance for 2,000    | 2,000 timesteps
+  timesteps on a 504-day window [Portfolio Optimization of  | 
+  Indian Equities and Cryptocurrencies, p. 3].              | 
+  LLM judge: yes
+
+===== [66/89] What dates define the COVID-19 crash regime in the portfolio study?
+  Retrieval: yes (expected paper_revised.pdf p. 3, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The COVID-19 crash regime is defined as February 15 to    | February 15 to April 15, 2020
+  April 15, 2020 [Portfolio Optimization of Indian Equities | 
+  and Cryptocurrencies, p. 3].                              | 
+  LLM judge: yes
+
+===== [67/89] Which asset had the lowest return and the largest drawdown?
+  Retrieval: yes (expected paper_revised.pdf p. 3, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  YESBANK.NS had the lowest return and the largest drawdown | YESBANK.NS, with a -9.25% annualized return and a -97.22%
+  [Portfolio Optimization of Indian Equities and            | maximum drawdown
+  Cryptocurrencies, p. 3].                                  | 
+  LLM judge: yes
+
+===== [68/89] Which policy achieved the highest net-of-tax return and Sharpe ratio?
+  Retrieval: yes (expected paper_revised.pdf p. 4, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The 1/N (equal weight) portfolio achieved the highest net | Equal weighting (1/N), with a 248.19% net return and a
+  return and Sharpe ratio, with PPO closely matched behind  | Sharpe ratio of 0.75
+  it [Portfolio Optimization of Indian Equities and         | 
+  Cryptocurrencies, p. 4]. The paper also states that no    | 
+  optimized policy exceeds equal weighting's net return or  | 
+  Sharpe ratio [Portfolio Optimization of Indian Equities   | 
+  and Cryptocurrencies, p. 5].                              | 
+  LLM judge: yes
+
+===== [69/89] What were the net total return and Sharpe ratio of XGBoost-MVO at the 15% cap?
+  Retrieval: yes (expected paper_revised.pdf p. 4, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The passages give XGBoost-MVO's net total return as       | 101.20% net total return and a Sharpe ratio of 0.37
+  101.20% [Portfolio Optimization of Indian Equities and    | 
+  Cryptocurrencies, p. 4] and [Portfolio Optimization of    | 
+  Indian Equities and Cryptocurrencies, p. 1]. However, the | 
+  Sharpe ratio for XGBoost-MVO at the 15% cap is not stated | 
+  in the passages. Table V, which would contain the cap-by- | 
+  cap Sharpe ratios, is only partially reproduced, so I     | 
+  don't know based on the provided documents.               | 
+  LLM judge: no
+
+===== [70/89] How does the weight distance between MVO and XGBoost-MVO change as the per-asset cap is loosened?
+  Retrieval: yes (expected paper_revised.pdf p. 4, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The mean weight distance between MVO and XGBoost-MVO      | It grows from 8.5% at a 12% cap to 21.2% at 15% and 69.4%
+  increases as the per-asset cap is loosened. It is 8.5% at | when the cap is removed
+  a 12% cap, 21.2% at a 15% cap, and 69.4% when the cap is  | 
+  removed [Portfolio Optimization of Indian Equities and    | 
+  Cryptocurrencies, p. 4]. The source describes this as     | 
+  tight caps compressing the differences between            | 
+  forecasting methods without removing them [Portfolio      | 
+  Optimization of Indian Equities and Cryptocurrencies, p.  | 
+  1].                                                       | 
+  LLM judge: yes
+
+===== [71/89] What happens to historical-mean MVO's Sharpe ratio as the per-asset cap is loosened from 12% to 100%?
+  Retrieval: yes (expected paper_revised.pdf p. 4, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The passages state that looser caps do not help           | It falls steadily from 0.67 to 0.35
+  historical-mean MVO, whose Sharpe ratio falls steadily    | 
+  from 0.67 to 0.35 as the portfolio concentrates           | 
+  [Portfolio Optimization of Indian Equities and            | 
+  Cryptocurrencies, p. 4]. The passages also note that the  | 
+  cap acts as a useful regularizer against estimation       | 
+  error, and that relaxing it exposes historical-mean MVO   | 
+  to greater estimation error [Portfolio Optimization of    | 
+  Indian Equities and Cryptocurrencies, p. 4; Portfolio     | 
+  Optimization of Indian Equities and Cryptocurrencies, p.  | 
+  6].                                                       | 
+  LLM judge: yes
+
+===== [72/89] What were HRP's net volatility and CVaR95?
+  Retrieval: yes (expected paper_revised.pdf p. 5, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  HRP's volatility was 19.58% and its CVaR95 was −46.09%    | 19.58% volatility and -46.09% CVaR95
+  [Portfolio Optimization of Indian Equities and            | 
+  Cryptocurrencies, p. 5]. The table also reports these     | 
+  same figures for HRP under the 15% per-asset cap          | 
+  [Portfolio Optimization of Indian Equities and            | 
+  Cryptocurrencies, p. 4].  The question asks for "net"     | 
+  volatility and CVaR95, and the passages do not state      | 
+  whether these figures are net of costs or fees, so I      | 
+  can't confirm that they are net values.                   | 
+  LLM judge: yes
+
+===== [73/89] Why should PPO's performance not be read as evidence of learned skill?
+  Retrieval: yes (expected paper_revised.pdf p. 5, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  PPO's performance should not be read as evidence of       | Its weights differ from 1/N by only 3.0%, so it behaves
+  learned skill because its weights differ from 1/N by only | like a near-equal-weight portfolio
+  3.0% [Portfolio Optimization of Indian Equities and       | 
+  Cryptocurrencies, p. 5]. This follows partly from its     | 
+  design: a softmax over actions in [0, 1] limits the ratio | 
+  between any two unclipped weights to e ≈ 2.72, and the    | 
+  training budget is small [Portfolio Optimization of       | 
+  Indian Equities and Cryptocurrencies, p. 5]. Its          | 
+  performance should therefore be read as that of a near-   | 
+  equal-weight portfolio [Portfolio Optimization of Indian  | 
+  Equities and Cryptocurrencies, p. 5].                     | 
+  LLM judge: yes
+
+===== [74/89] Which policy had the smallest loss during the COVID-19 crash?
+  Retrieval: yes (expected paper_revised.pdf p. 5, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  Based on the frictionless regime results, the smallest    | HRP, with a return of -22.98%
+  return loss during the COVID-19 crash was for HRP, at     | 
+  −22.98% [Portfolio Optimization of Indian Equities and    | 
+  Cryptocurrencies, p. 5]. Among the policies, MVO had      | 
+  −23.16%, LSTM had −24.47%, XGB had −25.51%, and 1/N and   | 
+  PPO had −26.24% and −26.04% respectively [Portfolio       | 
+  Optimization of Indian Equities and Cryptocurrencies, p.  | 
+  5].  However, the passage notes that 1/N and PPO had      | 
+  smaller maximum drawdowns than HRP during the crash, with | 
+  1/N at −31.01% and PPO at −31.04% compared with HRP at    | 
+  −32.80% [Portfolio Optimization of Indian Equities and    | 
+  Cryptocurrencies, p. 5].                                  | 
+  LLM judge: yes
+
+===== [75/89] How many percentage points of total return did HRP and PPO lose to taxes and transaction costs?
+  Retrieval: yes (expected paper_revised.pdf p. 5, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  HRP lost 24.39 percentage points of total return to the   | 24.39 percentage points for HRP and 74.43 for PPO
+  tax and cost engine [Portfolio Optimization of Indian     | 
+  Equities and Cryptocurrencies, p. 5]. PPO lost 74.43      | 
+  percentage points [Portfolio Optimization of Indian       | 
+  Equities and Cryptocurrencies, p. 5]. Together, they lost | 
+  98.82 percentage points (24.39 + 74.43).                  | 
+  LLM judge: yes
+
+===== [76/89] What were HRP's average and maximum cryptocurrency allocations?
+  Retrieval: yes (expected paper_revised.pdf p. 5, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  HRP's average cryptocurrency allocation was 5.52%, and    | 5.52% on average and 7.31% at maximum
+  its maximum was 7.31% [Portfolio Optimization of Indian   | 
+  Equities and Cryptocurrencies, p. 5]. These figures are   | 
+  based on its 43 active rebalances [Portfolio Optimization | 
+  of Indian Equities and Cryptocurrencies, p. 5].           | 
+  LLM judge: yes
+
+===== [77/89] How is the tax model simplified in the portfolio study?
+  Retrieval: yes (expected paper_revised.pdf p. 6, found at rank 1)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  The tax model is simplified in several ways. It settles   | It settles tax by calendar year instead of the Indian
+  tax by calendar year instead of the Indian financial      | financial year, treats TDS as a cost although it is
+  year, treats TDS as a cost even though it is creditable,  | creditable, omits slippage, and allows a short-lived
+  omits slippage, and allows a short-lived negative cash    | negative cash balance
+  balance between a tax payment and the next rebalance      | 
+  [Portfolio Optimization of Indian Equities and            | 
+  Cryptocurrencies, p. 6].                                  | 
+  LLM judge: yes
+
+===== [78/89] What was the median end-to-end latency of pure MLKEM768 in the layered TLS study?
+  Retrieval: n/a (no expected source and page)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  I don't know based on the provided documents.             | I don't know based on the provided documents.
+  LLM judge: yes
+  Pass: yes (exact "I don't know" sentence)
+
+===== [79/89] At how many transactions per second did the PQC-enabled Nginx server reach its breaking point?
+  Retrieval: n/a (no expected source and page)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  I don't know based on the provided documents.             | I don't know based on the provided documents.
+  LLM judge: yes
+  Pass: yes (exact "I don't know" sentence)
+
+===== [80/89] What handshake latency was measured with Falcon certificates?
+  Retrieval: n/a (no expected source and page)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  I don't know based on the provided documents.             | I don't know based on the provided documents.
+  LLM judge: yes
+  Pass: yes (exact "I don't know" sentence)
+
+===== [81/89] What was the measured median handshake time with an initial congestion window of 20 segments?
+  Retrieval: n/a (no expected source and page)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  I don't know based on the provided documents.             | I don't know based on the provided documents.
+  LLM judge: yes
+  Pass: yes (exact "I don't know" sentence)
+
+===== [82/89] What was the measured post-quantum handshake latency over QUIC?
+  Retrieval: n/a (no expected source and page)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  I don't know based on the provided documents.             | I don't know based on the provided documents.
+  LLM judge: yes
+  Pass: yes (exact "I don't know" sentence)
+
+===== [83/89] How much does a Keysight CyPerf license cost?
+  Retrieval: n/a (no expected source and page)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  I don't know based on the provided documents.             | I don't know based on the provided documents.
+  LLM judge: yes
+  Pass: yes (exact "I don't know" sentence)
+
+===== [84/89] What was the NIFTY 50 index return over the backtest period?
+  Retrieval: n/a (no expected source and page)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  I don't know based on the provided documents.             | I don't know based on the provided documents.
+  LLM judge: yes
+  Pass: yes (exact "I don't know" sentence)
+
+===== [85/89] What percentage of the portfolio was allocated to gold?
+  Retrieval: n/a (no expected source and page)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  I don't know based on the provided documents.             | I don't know based on the provided documents.
+  LLM judge: yes
+  Pass: yes (exact "I don't know" sentence)
+
+===== [86/89] What net return did the HRP portfolio earn in 2025?
+  Retrieval: n/a (no expected source and page)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  I don't know based on the provided documents.             | I don't know based on the provided documents.
+  LLM judge: yes
+  Pass: yes (exact "I don't know" sentence)
+
+===== [87/89] How many hours did it take to train the LSTM models?
+  Retrieval: n/a (no expected source and page)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  I don't know based on the provided documents.             | I don't know based on the provided documents.
+  LLM judge: yes
+  Pass: yes (exact "I don't know" sentence)
+
+===== [88/89] What is the current RBI repo rate?
+  Retrieval: n/a (no expected source and page)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  I don't know based on the provided documents.             | I don't know based on the provided documents.
+  LLM judge: yes
+  Pass: yes (exact "I don't know" sentence)
+
+===== [89/89] What is the minimum wage in Karnataka?
+  Retrieval: n/a (no expected source and page)
+  ANSWER                                                    | EXPECTED
+  --------------------------------------------------------- | ---------------------------------------------------------
+  I don't know based on the provided documents.             | I don't know based on the provided documents.
+  LLM judge: yes
+  Pass: yes (exact "I don't know" sentence)
+
+===== Summary
+  Questions: 89, k = 4, reranker: on (top 20 reranked)
+  Retrieval: expected page in top 4 for 66/77 (86%)
+  "I don't know" rows passed: 12/12
+  LLM judge said yes: 69/89 (a hint only; check the answers yourself)

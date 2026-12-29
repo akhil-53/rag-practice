@@ -1,0 +1,342 @@
+{
+ "Which organizations are the authors of the layered TLS 1.3 performance analysis paper affiliated with?": [
+  "Which organizations are the authors of the layered TLS 1.3 performance analysis paper affiliated with?",
+  "Authors of the layered TLS 1.3 performance analysis paper affiliations"
+ ],
+ "How many requests were made in the layered TLS 1.3 study per performance test and in total?": [
+  "How many requests were made in the layered TLS 1.3 study per performance test and in total?",
+  "Requests per performance test in the layered TLS 1.3 study",
+  "Total requests in the layered TLS 1.3 study"
+ ],
+ "By what year does the NSA's CNSA 2.0 guidance require national security systems to adopt ML-KEM for key establishment?": [
+  "By what year does the NSA's CNSA 2.0 guidance require national security systems to adopt ML-KEM for key establishment?",
+  "The question asks about one specific fact (a year tied to one requirement), so the query is the question itself."
+ ],
+ "What are the five layers used to decompose HTTP-over-TLS latency in the layered analysis?": [
+  "What are the five layers used to decompose HTTP-over-TLS latency in the layered analysis?",
+  "This question asks about one thing: the five layers in a layered analysis of HTTP-over-TLS latency. A single query covers it."
+ ],
+ "What happens on the client during the TCP-to-TLS delay?": [
+  "What happens on the client during the TCP-to-TLS delay?",
+  "This question asks about one thing (what the client does during the gap between TCP connection establishment and TLS handshake completion), so the query is the question unchanged:"
+ ],
+ "When did Google Chrome enable hybrid post-quantum key exchange by default?": [
+  "When did Google Chrome enable hybrid post-quantum key exchange by default?",
+  "Google Chrome enabled hybrid post-quantum key exchange by default in Chrome 124, released in April 2024?",
+  "No, let me correct that: I should not state that as fact without checking. The search query for this question is simply:"
+ ],
+ "Which versions of Nginx, OpenSSL, liboqs and the OQS provider were used on the server in the layered TLS study?": [
+  "Which versions of Nginx, OpenSSL, liboqs and the OQS provider were used on the server in the layered TLS study?",
+  "Nginx version used in layered TLS study server",
+  "OpenSSL version used in layered TLS study server",
+  "liboqs and OQS provider versions used in layered TLS study server"
+ ],
+ "Which tool generated the client traffic in the layered TLS 1.3 study?": [
+  "Which tool generated the client traffic in the layered TLS 1.3 study?"
+ ],
+ "What backend response configurations were tested in the layered TLS study?": [
+  "What backend response configurations were tested in the layered TLS study?",
+  "The question asks about one thing (backend response configurations tested in a specific study), so the query stays the same."
+ ],
+ "How is Glass's delta calculated in the layered TLS study?": [
+  "How is Glass's delta calculated in the layered TLS study?",
+  "The question asks about one thing: how Glass's delta is calculated in a layered TLS study. It's a single fact, so the query is the question itself."
+ ],
+ "Why did the layered TLS study need to export the SSLKEYLOGFILE for each test run?": [
+  "Why did the layered TLS study need to export the SSLKEYLOGFILE for each test run?",
+  "The question asks about why a specific study needed to export SSLKEYLOGFILE for each test run. This is a single fact-seeking question, so per the instructions I should reply with the question unchanged."
+ ],
+ "Which key exchange groups were compared in the layered TLS study?": [
+  "Which key exchange groups were compared in the layered TLS study?",
+  "The question refers to a specific \"layered TLS study,\" but I don't have that document, so I can't tell which key exchange groups it compared. A search for the study's title or authors would likely find it.",
+  "Here is a query that should help locate it:",
+  "layered TLS study key exchange groups comparison"
+ ],
+ "Why was 0-RTT mode excluded from the layered TLS study?": [
+  "Why was 0-RTT mode excluded from the layered TLS study?",
+  "The question asks about a single thing (why 0-RTT mode was excluded from a particular study), so the query is the question unchanged:"
+ ],
+ "What was the median TCP-to-TLS delay for x25519 and x25519_MLKEM768 with a 4 KB response?": [
+  "What was the median TCP-to-TLS delay for x25519 and x25519_MLKEM768 with a 4 KB response?",
+  "median TCP-to-TLS delay x25519 4 KB response",
+  "median TCP-to-TLS delay x25519_MLKEM768 4 KB response"
+ ],
+ "What was the p95 TLS handshake latency of MLKEM512 with a 4 KB response in the layered TLS study?": [
+  "What was the p95 TLS handshake latency of MLKEM512 with a 4 KB response in the layered TLS study?",
+  "The question asks about a single value (p95 TLS handshake latency for one configuration), so the query is the question unchanged:"
+ ],
+ "How could a TLS library reduce the post-quantum TCP-to-TLS overhead?": [
+  "How could a TLS library reduce the post-quantum TCP-to-TLS overhead?"
+ ],
+ "What was the median (p50) TCP-to-TLS overhead factor for x25519_MLKEM768?": [
+  "What was the median (p50) TCP-to-TLS overhead factor for x25519_MLKEM768?",
+  "The question asks for one value (a median TCP-to-TLS overhead factor for x25519_MLKEM768), so I'll keep it as a single query:"
+ ],
+ "What share of total end-to-end connection time did the post-quantum cryptographic penalty account for in the layered TLS study?": [
+  "What share of total end-to-end connection time did the post-quantum cryptographic penalty account for in the layered TLS study?",
+  "The question asks for a single fact (the share of total end-to-end connection time attributed to the post-quantum cryptographic penalty in the layered TLS study), so it can be searched as-is:"
+ ],
+ "How did the median application response latency for x25519 change when the response body grew from 4 KB to 40 KB?": [
+  "How did the median application response latency for x25519 change when the response body grew from 4 KB to 40 KB?",
+  "median application response latency x25519 4 KB response body",
+  "median application response latency x25519 40 KB response body",
+  "x25519 response latency change with response body size 4 KB vs 40 KB"
+ ],
+ "What was the mean client CPU utilization for x25519 and x25519_MLKEM768 in the layered TLS study?": [
+  "What was the mean client CPU utilization for x25519 and x25519_MLKEM768 in the layered TLS study?",
+  "mean client CPU utilization x25519 layered TLS study",
+  "mean client CPU utilization x25519_MLKEM768 layered TLS study"
+ ],
+ "What is the client key_share size for MLKEM1024?": [
+  "What is the client key_share size for MLKEM1024?",
+  "What is the client key_share size for MLKEM1024"
+ ],
+ "Why is the server-side cost of ML-KEM key exchange small in TLS 1.3?": [
+  "Why is the server-side cost of ML-KEM key exchange small in TLS 1.3?",
+  "The question asks about one thing: why the server-side cost is small, so I'll keep it as a single query."
+ ],
+ "What was the median end-to-end latency for x25519 with a 4 KB response?": [
+  "What was the median end-to-end latency for x25519 with a 4 KB response?",
+  "median end-to-end latency for x25519 with a 4 KB response"
+ ],
+ "Which configuration had the highest median end-to-end latency in the 4 KB scenario of the layered TLS study?": [
+  "Which configuration had the highest median end-to-end latency in the 4 KB scenario of the layered TLS study?",
+  "The question asks for one thing: the configuration with the highest median end-to-end latency in the 4 KB scenario, so I'll pass it through unchanged."
+ ],
+ "Which AI tool did the authors of the layered TLS study disclose using?": [
+  "Which AI tool did the authors of the layered TLS study disclose using?"
+ ],
+ "Which project and funding programme supported the layered TLS study?": [
+  "Which project and funding programme supported the layered TLS study?",
+  "The question asks for two things: the project and the funding programme. I'll search for each separately.",
+  "layered TLS study project",
+  "layered TLS study funding programme"
+ ],
+ "How many TLS 1.3 connections were measured in the slow and lossy networks study?": [
+  "How many TLS 1.3 connections were measured in the slow and lossy networks study?"
+ ],
+ "How much did hybrid key exchange (X25519MLKEM768) add to the median handshake without network impairment in the slow and lossy networks study?": [
+  "How much did hybrid key exchange (X25519MLKEM768) add to the median handshake without network impairment in the slow and lossy networks study?",
+  "hybrid key exchange X25519MLKEM768 median handshake latency without network impairment slow and lossy networks study",
+  "X25519MLKEM768 handshake overhead compared to X25519 baseline without impairment"
+ ],
+ "Why does key exchange need to be replaced with post-quantum algorithms sooner than signatures?": [
+  "Why does key exchange need to be replaced with post-quantum algorithms sooner than signatures?",
+  "Key exchange (KEM-based or Diffie-Hellman-style agreement) and signatures are both threatened by quantum computers via Shor's algorithm, but they need replacing on different timelines for reasons that come down to what an attacker can do with each.",
+  "*Key exchange is vulnerable to \"harvest now, decrypt later.\"** An adversary can record encrypted traffic today, store it, and decrypt it once a cryptographically relevant quantum computer exists."
+ ],
+ "What are the five configurations compared in the slow and lossy networks study?": [
+  "What are the five configurations compared in the slow and lossy networks study?"
+ ],
+ "What are the delay and round-trip time of the slow network in the post-quantum TLS study?": [
+  "What are the delay and round-trip time of the slow network in the post-quantum TLS study?",
+  "post-quantum TLS study slow network delay",
+  "post-quantum TLS study slow network round-trip time"
+ ],
+ "What packet loss was applied in the lossy network condition?": [
+  "What packet loss was applied in the lossy network condition?"
+ ],
+ "How many bytes can the server send in one and in two rounds with an initial congestion window of ten segments?": [
+  "How many bytes can the server send in one and in two rounds with an initial congestion window of ten segments?",
+  "The question asks about two quantities: bytes sent in one round and in two rounds, with an initial congestion window of 10 segments. These are related but distinct facts, so I'll write one query for each.",
+  "initial congestion window of ten segments bytes sent in one round",
+  "initial congestion window of ten segments bytes sent in two rounds"
+ ],
+ "How did the control experiment differ from the main experiment in the slow and lossy networks study?": [
+  "How did the control experiment differ from the main experiment in the slow and lossy networks study?",
+  "The question asks about a comparison between two experiments (control vs. main) in one study, so it needs queries covering both sides and the study itself.",
+  "control experiment slow and lossy networks study",
+  "main experiment slow and lossy networks study"
+ ],
+ "What hardware and OpenSSL version were used in the slow and lossy networks study?": [
+  "What hardware and OpenSSL version were used in the slow and lossy networks study?",
+  "The question asks for two things (hardware and OpenSSL version), so I'll write one query for each, keeping the study context in both.",
+  "slow and lossy networks study hardware used",
+  "slow and lossy networks study OpenSSL version used"
+ ],
+ "Why was the first run of Experiment 1 discarded in the slow and lossy networks study?": [
+  "Why was the first run of Experiment 1 discarded in the slow and lossy networks study?",
+  "The question asks about a specific single fact (why the first run was discarded), so the query should be the question unchanged."
+ ],
+ "What was the median handshake time for PQ-ML-DSA and PQ-SLH-DSA on the slow network?": [
+  "What was the median handshake time for PQ-ML-DSA and PQ-SLH-DSA on the slow network?",
+  "PQ-ML-DSA median handshake time on the slow network",
+  "PQ-SLH-DSA median handshake time on the slow network"
+ ],
+ "Is the added latency on the slow network caused by key exchange or by authentication?": [
+  "Is the added latency on the slow network caused by key exchange or by authentication?",
+  "The question asks about two things (key exchange and authentication) as possible causes of the same latency, so I'll write one query for each, keeping the context of slow network latency.",
+  "added latency slow network key exchange",
+  "added latency slow network authentication"
+ ],
+ "How many bytes does PQ-ML-DSA send with the full certificate chain and by how much does this exceed the first window?": [
+  "How many bytes does PQ-ML-DSA send with the full certificate chain and by how much does this exceed the first window?",
+  "The question asks for two things: the byte count of PQ-ML-DSA with the full certificate chain, and how much that exceeds the first window. The search needs to find both the total size and the initial congestion window size, so two queries are needed.",
+  "PQ-ML-DSA full certificate chain size in bytes",
+  "PQ-ML-DSA initial congestion window size in bytes"
+ ],
+ "What was the median PQ-ML-DSA handshake time on the slow network with the short certificate chain?": [
+  "What was the median PQ-ML-DSA handshake time on the slow network with the short certificate chain?"
+ ],
+ "How long did building the ClientHello take for Classical and Hybrid on the normal network in the slow and lossy networks study?": [
+  "How long did building the ClientHello take for Classical and Hybrid on the normal network in the slow and lossy networks study?",
+  "The question asks for two values (Classical and Hybrid) from one study, so I'll write one query for each, keeping the shared context.",
+  "ClientHello build time for Classical key exchange on the normal network in the slow and lossy networks study",
+  "ClientHello build time for Hybrid key exchange on the normal network in the slow and lossy networks study"
+ ],
+ "What percentage of Classical and PQ-SLH-DSA connections needed a retransmission on the slow+lossy network?": [
+  "What percentage of Classical and PQ-SLH-DSA connections needed a retransmission on the slow+lossy network?"
+ ],
+ "By what factor did post-quantum key exchange, ML-DSA certificates and SLH-DSA certificates increase the data volume per handshake?": [
+  "By what factor did post-quantum key exchange, ML-DSA certificates and SLH-DSA certificates increase the data volume per handshake?",
+  "Post-quantum key exchange data size increase per TLS handshake",
+  "ML-DSA certificate chain size compared to classical certificates",
+  "SLH-DSA certificate chain size compared to classical certificates"
+ ],
+ "What was the interaction between delay and loss for PQ-SLH-DSA?": [
+  "What was the interaction between delay and loss for PQ-SLH-DSA?",
+  "The question asks about one thing: the interaction between delay and loss for PQ-SLH-DSA. So I reply with the question unchanged."
+ ],
+ "What are the public key and signature sizes of ML-DSA-65?": [
+  "What are the public key and signature sizes of ML-DSA-65?",
+  "ML-DSA-65 public key size and signature size in bytes"
+ ],
+ "How long does one SLH-DSA-128f signing operation take?": [
+  "How long does one SLH-DSA-128f signing operation take?",
+  "How long does one SLH-DSA-128f signing operation take"
+ ],
+ "How can operators keep the server flight below the initial congestion window?": [
+  "How can operators keep the server flight below the initial congestion window?",
+  "The question asks one thing: how operators can keep the server flight below the initial congestion window. That's a single concept, so the query is the question unchanged:"
+ ],
+ "What initial window size would already hold the full ML-DSA flight according to the model?": [
+  "What initial window size would already hold the full ML-DSA flight according to the model?",
+  "The question asks for a single value (an initial window size that would hold the full ML-DSA flight), so the search query is the question unchanged:"
+ ],
+ "What does the slow and lossy networks study suggest for a migration to post-quantum TLS?": [
+  "What does the slow and lossy networks study suggest for a migration to post-quantum TLS?",
+  "The question concerns a specific study on slow and lossy networks and its implications for post-quantum TLS migration. Here are the search queries:",
+  "slow and lossy networks post-quantum TLS migration study",
+  "post-quantum TLS performance on constrained or lossy networks"
+ ],
+ "Which university are the authors of the Indian equities and cryptocurrencies portfolio paper from?": [
+  "Which university are the authors of the Indian equities and cryptocurrencies portfolio paper from?",
+  "Indian equities and cryptocurrencies portfolio paper authors university"
+ ],
+ "Which six allocation policies are compared in the portfolio study?": [
+  "Which six allocation policies are compared in the portfolio study?",
+  "The question asks about one thing: the six allocation policies compared in the portfolio study. So I reply with the question unchanged."
+ ],
+ "What per-asset and cryptocurrency caps do the three MVO variants share?": [
+  "What per-asset and cryptocurrency caps do the three MVO variants share?",
+  "The question asks about caps shared across three MVO variants, which covers two concepts: per-asset caps and cryptocurrency caps. Each needs its own query, keeping the MVO context.",
+  "MVO variants per-asset weight caps",
+  "MVO variants cryptocurrency allocation caps"
+ ],
+ "What period does the portfolio backtest cover?": [
+  "What period does the portfolio backtest cover?",
+  "portfolio backtest time period"
+ ],
+ "Why does the portfolio backtest start in November 2017?": [
+  "Why does the portfolio backtest start in November 2017?",
+  "The question asks for a single fact (the reason the backtest starts in November 2017), so the query is the question itself."
+ ],
+ "Which two cryptocurrencies are in the portfolio study's asset universe?": [
+  "Which two cryptocurrencies are in the portfolio study's asset universe?",
+  "portfolio study asset universe cryptocurrencies",
+  "two cryptocurrencies included in the portfolio study asset universe"
+ ],
+ "Why was the FinBERT sentiment feature excluded from the reported results?": [
+  "Why was the FinBERT sentiment feature excluded from the reported results?",
+  "FinBERT sentiment feature exclusion reason"
+ ],
+ "How many times was the portfolio rebalanced in the base backtest?": [
+  "How many times was the portfolio rebalanced in the base backtest?"
+ ],
+ "What is the smallest feasible per-asset cap given eight equities and a 10% crypto cap?": [
+  "What is the smallest feasible per-asset cap given eight equities and a 10% crypto cap?",
+  "Smallest feasible per-asset cap given eight equities and a 10% crypto cap",
+  "What is the smallest feasible per-asset cap when a portfolio holds eight equities and a 10% crypto cap?"
+ ],
+ "What is the starting capital in the portfolio backtest?": [
+  "What is the starting capital in the portfolio backtest?"
+ ],
+ "What TDS does the cost engine apply to cryptocurrency sales and from when?": [
+  "What TDS does the cost engine apply to cryptocurrency sales and from when?",
+  "cost engine TDS cryptocurrency sales",
+  "TDS on cryptocurrency sales effective date",
+  "cryptocurrency transactions tax deducted at source rate"
+ ],
+ "At what rates does the portfolio study tax short- and long-term equity gains?": [
+  "At what rates does the portfolio study tax short- and long-term equity gains?",
+  "What tax rate applies to short-term equity gains in the portfolio study?",
+  "What tax rate applies to long-term equity gains in the portfolio study?"
+ ],
+ "What does the 1/N-C control portfolio hold?": [
+  "What does the 1/N-C control portfolio hold?"
+ ],
+ "What risk-free rate is used in the portfolio study?": [
+  "What risk-free rate is used in the portfolio study?"
+ ],
+ "How is the XGBoost model configured in the portfolio study?": [
+  "How is the XGBoost model configured in the portfolio study?"
+ ],
+ "How many timesteps is the PPO agent trained for at each rebalance?": [
+  "How many timesteps is the PPO agent trained for at each rebalance?"
+ ],
+ "What dates define the COVID-19 crash regime in the portfolio study?": [
+  "What dates define the COVID-19 crash regime in the portfolio study?",
+  "The question asks for the dates defining one thing (the COVID-19 crash regime), so it stays a single query."
+ ],
+ "Which asset had the lowest return and the largest drawdown?": [
+  "Which asset had the lowest return and the largest drawdown?",
+  "The question asks about two things (lowest return and largest drawdown), so I'll write one query for each, keeping the context of the question.",
+  "lowest return of any asset",
+  "largest drawdown of any asset"
+ ],
+ "Which policy achieved the highest net-of-tax return and Sharpe ratio?": [
+  "Which policy achieved the highest net-of-tax return and Sharpe ratio?",
+  "Highest net-of-tax return of policy",
+  "Highest Sharpe ratio of policy"
+ ],
+ "What were the net total return and Sharpe ratio of XGBoost-MVO at the 15% cap?": [
+  "What were the net total return and Sharpe ratio of XGBoost-MVO at the 15% cap?",
+  "XGBoost-MVO net total return at 15% cap",
+  "XGBoost-MVO Sharpe ratio at 15% cap"
+ ],
+ "How does the weight distance between MVO and XGBoost-MVO change as the per-asset cap is loosened?": [
+  "How does the weight distance between MVO and XGBoost-MVO change as the per-asset cap is loosened?",
+  "The question asks about two things that need to be found separately: the weight distance of MVO and of XGBoost-MVO, and how it changes as the per-asset cap is loosened. A reasonable split is:",
+  "weight distance between MVO and XGBoost-MVO as the per-asset cap is loosened",
+  "MVO portfolio weights under different per-asset weight caps"
+ ],
+ "What happens to historical-mean MVO's Sharpe ratio as the per-asset cap is loosened from 12% to 100%?": [
+  "What happens to historical-mean MVO's Sharpe ratio as the per-asset cap is loosened from 12% to 100%?",
+  "historical-mean MVO Sharpe ratio per-asset cap 12% to 100%"
+ ],
+ "What were HRP's net volatility and CVaR95?": [
+  "What were HRP's net volatility and CVaR95?",
+  "HRP's net volatility",
+  "HRP's net CVaR95"
+ ],
+ "Why should PPO's performance not be read as evidence of learned skill?": [
+  "Why should PPO's performance not be read as evidence of learned skill?"
+ ],
+ "Which policy had the smallest loss during the COVID-19 crash?": [
+  "Which policy had the smallest loss during the COVID-19 crash?"
+ ],
+ "How many percentage points of total return did HRP and PPO lose to taxes and transaction costs?": [
+  "How many percentage points of total return did HRP and PPO lose to taxes and transaction costs?",
+  "The question asks about two separate things (HRP and PPO), each needing its own figure for taxes and transaction costs, so I'll write one query per fund.",
+  "HRP taxes and transaction costs percentage points of total return",
+  "PPO taxes and transaction costs percentage points of total return"
+ ],
+ "What were HRP's average and maximum cryptocurrency allocations?": [
+  "What were HRP's average and maximum cryptocurrency allocations?",
+  "HRP cryptocurrency allocation average",
+  "HRP cryptocurrency allocation maximum"
+ ],
+ "How is the tax model simplified in the portfolio study?": [
+  "How is the tax model simplified in the portfolio study?"
+ ]
+}

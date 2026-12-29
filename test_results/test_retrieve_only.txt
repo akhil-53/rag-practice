@@ -1,0 +1,273 @@
+Note: "2603.11006v2 1.pdf" in questions.csv is matched to the file "2603.11006v2.pdf".
+Note: "main 2.pdf" in questions.csv is matched to the file "main (2).pdf".
+
+===== [1/89] Which organizations are the authors of the layered TLS 1.3 performance analysis paper affiliated with?
+  Retrieval: no  (expected 2603.11006v2 1.pdf p. 1; got 2603.11006v2.pdf p. 27, 2603.11006v2.pdf p. 9, 2603.11006v2.pdf p. 11, 2603.11006v2.pdf p. 22)
+
+===== [2/89] How many requests were made in the layered TLS 1.3 study per performance test and in total?
+  Retrieval: no  (expected 2603.11006v2 1.pdf p. 2; got 2603.11006v2.pdf p. 1, 2603.11006v2.pdf p. 11, 2603.11006v2.pdf p. 11, 2603.11006v2.pdf p. 1)
+
+===== [3/89] By what year does the NSA's CNSA 2.0 guidance require national security systems to adopt ML-KEM for key establishment?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 2, found at rank 1)
+
+===== [4/89] What are the five layers used to decompose HTTP-over-TLS latency in the layered analysis?
+  Retrieval: no  (expected 2603.11006v2 1.pdf p. 4; got 2603.11006v2.pdf p. 10, 2603.11006v2.pdf p. 9, 2603.11006v2.pdf p. 11, 2603.11006v2.pdf p. 8)
+
+===== [5/89] What happens on the client during the TCP-to-TLS delay?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 4, found at rank 1)
+
+===== [6/89] When did Google Chrome enable hybrid post-quantum key exchange by default?
+  Retrieval: no  (expected 2603.11006v2 1.pdf p. 4; got main (2).pdf p. 6, main (2).pdf p. 6, main (2).pdf p. 1, main (2).pdf p. 2)
+
+===== [7/89] Which versions of Nginx, OpenSSL, liboqs and the OQS provider were used on the server in the layered TLS study?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 6, found at rank 1)
+
+===== [8/89] Which tool generated the client traffic in the layered TLS 1.3 study?
+  Retrieval: no  (expected 2603.11006v2 1.pdf p. 6; got 2603.11006v2.pdf p. 11, 2603.11006v2.pdf p. 11, 2603.11006v2.pdf p. 2, 2603.11006v2.pdf p. 11)
+
+===== [9/89] What backend response configurations were tested in the layered TLS study?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 7, found at rank 3)
+
+===== [10/89] How is Glass's delta calculated in the layered TLS study?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 8, found at rank 1)
+
+===== [11/89] Why did the layered TLS study need to export the SSLKEYLOGFILE for each test run?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 8, found at rank 1)
+
+===== [12/89] Which key exchange groups were compared in the layered TLS study?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 8, found at rank 3)
+
+===== [13/89] Why was 0-RTT mode excluded from the layered TLS study?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 9, found at rank 1)
+
+===== [14/89] What was the median TCP-to-TLS delay for x25519 and x25519_MLKEM768 with a 4 KB response?
+  Retrieval: no  (expected 2603.11006v2 1.pdf p. 11; got 2603.11006v2.pdf p. 22, 2603.11006v2.pdf p. 19, 2603.11006v2.pdf p. 22, 2603.11006v2.pdf p. 15)
+
+===== [15/89] What was the p95 TLS handshake latency of MLKEM512 with a 4 KB response in the layered TLS study?
+  Retrieval: no  (expected 2603.11006v2 1.pdf p. 11; got 2603.11006v2.pdf p. 22, 2603.11006v2.pdf p. 14, 2603.11006v2.pdf p. 18, 2603.11006v2.pdf p. 14)
+
+===== [16/89] How could a TLS library reduce the post-quantum TCP-to-TLS overhead?
+  Retrieval: no  (expected 2603.11006v2 1.pdf p. 13; got main (2).pdf p. 7, 2603.11006v2.pdf p. 1, 2603.11006v2.pdf p. 23, 2603.11006v2.pdf p. 25)
+
+===== [17/89] What was the median (p50) TCP-to-TLS overhead factor for x25519_MLKEM768?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 16, found at rank 3)
+
+===== [18/89] What share of total end-to-end connection time did the post-quantum cryptographic penalty account for in the layered TLS study?
+  Retrieval: no  (expected 2603.11006v2 1.pdf p. 17; got main (2).pdf p. 2, main (2).pdf p. 7, main (2).pdf p. 7, main (2).pdf p. 1)
+
+===== [19/89] How did the median application response latency for x25519 change when the response body grew from 4 KB to 40 KB?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 18, found at rank 1)
+
+===== [20/89] What was the mean client CPU utilization for x25519 and x25519_MLKEM768 in the layered TLS study?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 20, found at rank 1)
+
+===== [21/89] What is the client key_share size for MLKEM1024?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 20, found at rank 2)
+
+===== [22/89] Why is the server-side cost of ML-KEM key exchange small in TLS 1.3?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 21, found at rank 1)
+
+===== [23/89] What was the median end-to-end latency for x25519 with a 4 KB response?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 22, found at rank 1)
+
+===== [24/89] Which configuration had the highest median end-to-end latency in the 4 KB scenario of the layered TLS study?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 22, found at rank 1)
+
+===== [25/89] Which AI tool did the authors of the layered TLS study disclose using?
+  Retrieval: yes (expected 2603.11006v2 1.pdf p. 25, found at rank 1)
+
+===== [26/89] Which project and funding programme supported the layered TLS study?
+  Retrieval: no  (expected 2603.11006v2 1.pdf p. 25; got 2603.11006v2.pdf p. 27, 2603.11006v2.pdf p. 1, 2603.11006v2.pdf p. 22, 2603.11006v2.pdf p. 8)
+
+===== [27/89] How many TLS 1.3 connections were measured in the slow and lossy networks study?
+  Retrieval: yes (expected main 2.pdf p. 1, found at rank 1)
+
+===== [28/89] How much did hybrid key exchange (X25519MLKEM768) add to the median handshake without network impairment in the slow and lossy networks study?
+  Retrieval: yes (expected main 2.pdf p. 1, found at rank 1)
+
+===== [29/89] Why does key exchange need to be replaced with post-quantum algorithms sooner than signatures?
+  Retrieval: yes (expected main 2.pdf p. 1, found at rank 2)
+
+===== [30/89] What are the five configurations compared in the slow and lossy networks study?
+  Retrieval: yes (expected main 2.pdf p. 3, found at rank 3)
+
+===== [31/89] What are the delay and round-trip time of the slow network in the post-quantum TLS study?
+  Retrieval: no  (expected main 2.pdf p. 3; got main (2).pdf p. 2, main (2).pdf p. 1, main (2).pdf p. 7, main (2).pdf p. 6)
+
+===== [32/89] What packet loss was applied in the lossy network condition?
+  Retrieval: yes (expected main 2.pdf p. 3, found at rank 3)
+
+===== [33/89] How many bytes can the server send in one and in two rounds with an initial congestion window of ten segments?
+  Retrieval: yes (expected main 2.pdf p. 3, found at rank 1)
+
+===== [34/89] How did the control experiment differ from the main experiment in the slow and lossy networks study?
+  Retrieval: yes (expected main 2.pdf p. 3, found at rank 3)
+
+===== [35/89] What hardware and OpenSSL version were used in the slow and lossy networks study?
+  Retrieval: yes (expected main 2.pdf p. 4, found at rank 2)
+
+===== [36/89] Why was the first run of Experiment 1 discarded in the slow and lossy networks study?
+  Retrieval: yes (expected main 2.pdf p. 4, found at rank 1)
+
+===== [37/89] What was the median handshake time for PQ-ML-DSA and PQ-SLH-DSA on the slow network?
+  Retrieval: yes (expected main 2.pdf p. 4, found at rank 2)
+
+===== [38/89] Is the added latency on the slow network caused by key exchange or by authentication?
+  Retrieval: yes (expected main 2.pdf p. 4, found at rank 2)
+
+===== [39/89] How many bytes does PQ-ML-DSA send with the full certificate chain and by how much does this exceed the first window?
+  Retrieval: yes (expected main 2.pdf p. 4, found at rank 1)
+
+===== [40/89] What was the median PQ-ML-DSA handshake time on the slow network with the short certificate chain?
+  Retrieval: yes (expected main 2.pdf p. 4, found at rank 1)
+
+===== [41/89] How long did building the ClientHello take for Classical and Hybrid on the normal network in the slow and lossy networks study?
+  Retrieval: yes (expected main 2.pdf p. 4, found at rank 3)
+
+===== [42/89] What percentage of Classical and PQ-SLH-DSA connections needed a retransmission on the slow+lossy network?
+  Retrieval: yes (expected main 2.pdf p. 5, found at rank 1)
+
+===== [43/89] By what factor did post-quantum key exchange, ML-DSA certificates and SLH-DSA certificates increase the data volume per handshake?
+  Retrieval: yes (expected main 2.pdf p. 5, found at rank 1)
+
+===== [44/89] What was the interaction between delay and loss for PQ-SLH-DSA?
+  Retrieval: yes (expected main 2.pdf p. 6, found at rank 3)
+
+===== [45/89] What are the public key and signature sizes of ML-DSA-65?
+  Retrieval: yes (expected main 2.pdf p. 6, found at rank 3)
+
+===== [46/89] How long does one SLH-DSA-128f signing operation take?
+  Retrieval: yes (expected main 2.pdf p. 6, found at rank 1)
+
+===== [47/89] How can operators keep the server flight below the initial congestion window?
+  Retrieval: no  (expected main 2.pdf p. 6; got main (2).pdf p. 7, 2603.11006v2.pdf p. 9, main (2).pdf p. 3, 2603.11006v2.pdf p. 23)
+
+===== [48/89] What initial window size would already hold the full ML-DSA flight according to the model?
+  Retrieval: yes (expected main 2.pdf p. 6, found at rank 2)
+
+===== [49/89] What does the slow and lossy networks study suggest for a migration to post-quantum TLS?
+  Retrieval: yes (expected main 2.pdf p. 7, found at rank 1)
+
+===== [50/89] Which university are the authors of the Indian equities and cryptocurrencies portfolio paper from?
+  Retrieval: yes (expected paper_revised.pdf p. 1, found at rank 1)
+
+===== [51/89] Which six allocation policies are compared in the portfolio study?
+  Retrieval: yes (expected paper_revised.pdf p. 1, found at rank 2)
+
+===== [52/89] What per-asset and cryptocurrency caps do the three MVO variants share?
+  Retrieval: yes (expected paper_revised.pdf p. 1, found at rank 1)
+
+===== [53/89] What period does the portfolio backtest cover?
+  Retrieval: yes (expected paper_revised.pdf p. 2, found at rank 1)
+
+===== [54/89] Why does the portfolio backtest start in November 2017?
+  Retrieval: yes (expected paper_revised.pdf p. 2, found at rank 1)
+
+===== [55/89] Which two cryptocurrencies are in the portfolio study's asset universe?
+  Retrieval: no  (expected paper_revised.pdf p. 2; got paper_revised.pdf p. 1, paper_revised.pdf p. 1, paper_revised.pdf p. 6, paper_revised.pdf p. 1)
+
+===== [56/89] Why was the FinBERT sentiment feature excluded from the reported results?
+  Retrieval: yes (expected paper_revised.pdf p. 2, found at rank 1)
+
+===== [57/89] How many times was the portfolio rebalanced in the base backtest?
+  Retrieval: yes (expected paper_revised.pdf p. 2, found at rank 1)
+
+===== [58/89] What is the smallest feasible per-asset cap given eight equities and a 10% crypto cap?
+  Retrieval: yes (expected paper_revised.pdf p. 2, found at rank 1)
+
+===== [59/89] What is the starting capital in the portfolio backtest?
+  Retrieval: yes (expected paper_revised.pdf p. 2, found at rank 1)
+
+===== [60/89] What TDS does the cost engine apply to cryptocurrency sales and from when?
+  Retrieval: yes (expected paper_revised.pdf p. 2, found at rank 2)
+
+===== [61/89] At what rates does the portfolio study tax short- and long-term equity gains?
+  Retrieval: yes (expected paper_revised.pdf p. 2, found at rank 1)
+
+===== [62/89] What does the 1/N-C control portfolio hold?
+  Retrieval: yes (expected paper_revised.pdf p. 3, found at rank 1)
+
+===== [63/89] What risk-free rate is used in the portfolio study?
+  Retrieval: yes (expected paper_revised.pdf p. 3, found at rank 1)
+
+===== [64/89] How is the XGBoost model configured in the portfolio study?
+  Retrieval: yes (expected paper_revised.pdf p. 3, found at rank 1)
+
+===== [65/89] How many timesteps is the PPO agent trained for at each rebalance?
+  Retrieval: yes (expected paper_revised.pdf p. 3, found at rank 4)
+
+===== [66/89] What dates define the COVID-19 crash regime in the portfolio study?
+  Retrieval: yes (expected paper_revised.pdf p. 3, found at rank 1)
+
+===== [67/89] Which asset had the lowest return and the largest drawdown?
+  Retrieval: yes (expected paper_revised.pdf p. 3, found at rank 3)
+
+===== [68/89] Which policy achieved the highest net-of-tax return and Sharpe ratio?
+  Retrieval: yes (expected paper_revised.pdf p. 4, found at rank 1)
+
+===== [69/89] What were the net total return and Sharpe ratio of XGBoost-MVO at the 15% cap?
+  Retrieval: yes (expected paper_revised.pdf p. 4, found at rank 2)
+
+===== [70/89] How does the weight distance between MVO and XGBoost-MVO change as the per-asset cap is loosened?
+  Retrieval: yes (expected paper_revised.pdf p. 4, found at rank 1)
+
+===== [71/89] What happens to historical-mean MVO's Sharpe ratio as the per-asset cap is loosened from 12% to 100%?
+  Retrieval: yes (expected paper_revised.pdf p. 4, found at rank 1)
+
+===== [72/89] What were HRP's net volatility and CVaR95?
+  Retrieval: yes (expected paper_revised.pdf p. 5, found at rank 1)
+
+===== [73/89] Why should PPO's performance not be read as evidence of learned skill?
+  Retrieval: yes (expected paper_revised.pdf p. 5, found at rank 2)
+
+===== [74/89] Which policy had the smallest loss during the COVID-19 crash?
+  Retrieval: yes (expected paper_revised.pdf p. 5, found at rank 1)
+
+===== [75/89] How many percentage points of total return did HRP and PPO lose to taxes and transaction costs?
+  Retrieval: yes (expected paper_revised.pdf p. 5, found at rank 1)
+
+===== [76/89] What were HRP's average and maximum cryptocurrency allocations?
+  Retrieval: yes (expected paper_revised.pdf p. 5, found at rank 1)
+
+===== [77/89] How is the tax model simplified in the portfolio study?
+  Retrieval: yes (expected paper_revised.pdf p. 6, found at rank 2)
+
+===== [78/89] What was the median end-to-end latency of pure MLKEM768 in the layered TLS study?
+  Retrieval: n/a (no expected source and page)
+
+===== [79/89] At how many transactions per second did the PQC-enabled Nginx server reach its breaking point?
+  Retrieval: n/a (no expected source and page)
+
+===== [80/89] What handshake latency was measured with Falcon certificates?
+  Retrieval: n/a (no expected source and page)
+
+===== [81/89] What was the measured median handshake time with an initial congestion window of 20 segments?
+  Retrieval: n/a (no expected source and page)
+
+===== [82/89] What was the measured post-quantum handshake latency over QUIC?
+  Retrieval: n/a (no expected source and page)
+
+===== [83/89] How much does a Keysight CyPerf license cost?
+  Retrieval: n/a (no expected source and page)
+
+===== [84/89] What was the NIFTY 50 index return over the backtest period?
+  Retrieval: n/a (no expected source and page)
+
+===== [85/89] What percentage of the portfolio was allocated to gold?
+  Retrieval: n/a (no expected source and page)
+
+===== [86/89] What net return did the HRP portfolio earn in 2025?
+  Retrieval: n/a (no expected source and page)
+
+===== [87/89] How many hours did it take to train the LSTM models?
+  Retrieval: n/a (no expected source and page)
+
+===== [88/89] What is the current RBI repo rate?
+  Retrieval: n/a (no expected source and page)
+
+===== [89/89] What is the minimum wage in Karnataka?
+  Retrieval: n/a (no expected source and page)
+
+===== Summary
+  Questions: 89, k = 4
+  Retrieval: expected page in top 4 for 64/77 (83%)

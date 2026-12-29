@@ -1,0 +1,6 @@
+pypdf
+fastembed
+faiss-cpu
+numpy
+anthropic
+python-dotenv
